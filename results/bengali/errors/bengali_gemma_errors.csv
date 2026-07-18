@@ -1,0 +1,176 @@
+text,true_label_str,predicted_str,error_type
+অরে কি বুজে মডেল হলো? অর মুখ ভর্তি দাত,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+বাচ্চাদের খাবার ডেকে রাখ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আপনি তো এখন মাইনক্যা চিপায় পইড়া গেছেন।আর এই মাইনক্যা চিপা থেকে বাচতে এবং নিজের জনপ্রিয়তা ধরে রাখতে বাস্তবিক নাটক করছেন।আপনি যাই বলেন না কেন আপনি ঠিকই আপনার অবস্থানে রয়েছেন।নাটক করতে করতে এখন বাস্তব জীবনেও নাটক শুরু করে দিয়েছেন।আপনার বাবাও একজন স্বীকৃত নাস্তিক আর আপনি কতটুকু ভাল হবেন সেটা গতকাল প্রকাশ পেয়েছে।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+এস্ব মেয়েরা জনপ্রিয় ভারানোর জন্ন তারা রাস্তা ও নেমে জেতে পারে কেনো নাজে তাদের মাতায় শুদু একটাই ভাবনা জনো প্রিয়তা ভারানোর এই ভাবনা তারা আল্লাহ কে ভুলেজায় তাদের জন্ন দোয়া করুন তাদের কে জেনো আল্লাহ শটিক পত দেখান শবাই বলি আমিন,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+নাহ্ ! মেকাপ সীমিত আকারের করার কারনে সুন্দর দেখাচ্ছেনা,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+হেতেরে দেহার পর মনটা কইতাছি এমন করি। ,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"‘হিন্দুর ওপর অত্যাচার হলে মুসলমান প্রতিবাদ করবে, মুসলমানের ওপর হলে হিন্দু করবে প্রতিবাদ। এই সহযোগিতা, এই সহমর্মিতাই পৃথিবীকে সুন্দর করবে।’ প্রত্যাশা করি।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+একটা পরিপাটি পরি,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তোর সুন্দর চেহেরা মহান আললাহ্ বানাইছে তোর মার পেটে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"নিজের পারসোনালিটি, নিজের প্লেটফরম,, নিজেকেই ধরে রাখতে হয়।  সেলিব্রিটি হলে বা জনগনের চাহিদার কেউ হলে সবসময় নিজেকে সংযোজিত রেখে কথা বলা উচিত, এমন কিছু হুট হাট করে বলা উচিত না, যা ক্যারীয়ার কে ধ্বংস করে দেয়।  আমাদের নবী কারী ( সঃ) অনেক কাফেরদের হাজারো সুযোগ দিয়েছে ভালো হবার, আপনি ও পাবেন, নিজেকে সংযোজিত করুন দোয়া রইলো আপনার জন্য,, আল্লাহ হেদায়েত দান করুক",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+হিন্দু দের নিএ কিছূ কথা বলার অনো রোধ রইলো,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+দূর হ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+নোবেল কে নাসিমের সেবা করার দায়িত্ব দেওয়া হোক।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"ধরি জুতা দি মার,,,,এতদিন তো শেখ মুজিব  পড়েছি",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এর সটিক বিচার করা হউক যারা  এই কাজ করেছে।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+মিডল...,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আমাদের বাড়ি গরুটা এরচেয়ে বড় ধানের বোঝা মাথায় নিতে পারে এক পাখি ধান কাটতে সময় লাগবে এক বছর  এক পাখি ক্ষেতের ধান মাড়াই তে সময় লাগবে 2 বছর,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+খাটি কথা,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+বাংলাদেসের GPA-5পাওয়া পতিতা,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+এখন আবার যোগ ব্যায়াম শুরু করলেন।।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এদের কাজই দেশকে বিভক্ত করা |ইন্ডিয়াতে যেমন বাংলাদেশেও তেমন|,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সারা বিশ্ব নায় সাত আসমান সাত জমিন এর যত মানুষ ও পেরেস্তা আছে তানরে সবে চিনে।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+ভেরি পুউর ডিসিশন বাই সাকিব,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"ভুলক্রমে, লাইক মেরে দিয়েছিলাম। সাথে সাথে লাইক উঠিয়ে হা হা দিলাম।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+হ্যাচারির  শ্রমিকদের বেতন পরিশোধ করা হচ্ছে না কেন??,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সহমত মিডিয়া এমন একটা জায়গা মানুষ কে আকাশে তুলতে সময় লাগে নাতেমনি নিচে নামতে ও সময় লাগে না,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+কামালের পাল্লায় পরে ফেইল নিশ্চিত  মেয়র সাহেব জয় হবে নৌকার,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+হে আল্লাহ তুমি  মুসলিম জাতিকে হেফাজত কর।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"তার মানে ওর হায়াত আর বেশি দিন নাই,১০০%",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+গরিবের পর্নস্টার❤ পরি মনি পুরাই আগুন,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"হুজুরদের প্রচুর গালি দিতে হবে কারণ বাংলাদেশে করোনা ভাইরাস আসার পেছনে তারাই দায়ী। এই হুজুররা করোনা ভাইরাস আসবে জেনেও ১৭মার্চ আতশ বাজি উৎসব করেছিল,এই হুজুররা দেশে করোনা ভাইরাস সনাক্ত হওয়ার পরও ২১ মার্চ ঢাকাসহ কয়েকটি জায়গাই নির্বাচন করেছিল।শুধু তাই নয়, এই হুজুররা আন্তর্জাতিক ফ্লাইট বন্ধ ঘোষণার পরও করোনা ভাইরাসের হটস্পট ইতালি, স্পেন, ইরান থেকে বাংলদেশে  প্রবাসীদের নিয়ে এসেছিল।এছাড়া, এই হুজুররা ঢাকাকে লক ডাউন ঘোষণা দিয়ে লাখ লাখ মানুষকে গ্রামে যেতে বাধ্য করেছিল, শুধু এটা করে ক্ষ্যান্ত হয়নি তারা ,পোশাক শ্রমিকদের চাকরি হারানোর হুমকি দিয়ে হাজার হাজার শ্রমিকদের পায়ে হেঁটে ঢাকায় ফিরতে বাধ্য  করেছিল তারা।দেশে করোনা ভাইরাস আসার পেছনে হুজুররাই দায়ী, হুজুরদের গোষ্ঠী উদ্ধার করতে হবে।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+তোকে হেব্বি লাগছে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আপনার টুইটারের কভার পিক এ এই ছবিটি দেখেই বুঝে ছিলাম আপনার কাছে ম্যাচটি কতটা ফ্যাবারিট ছিল!!,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আমার খুব পছন্দের গান আমি তোমার হাতের ঘুড়ি হবো খুলা আকাশে ইচ্ছে মত উড়াও বন্ধু বায়ুরি বাতাসে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"স্যার, জানতে চাইছিলাম জিলহজ্বের চাঁদ উঠলে কী মুরগী,বকরি,গরু,ভেড়া প্রাণী জবেহ করা যায় কী ?",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আমি মনে করি... যেহেতু আপনি মুসলিম।তাই আপু আপনি আল্লাহর কাছে  ক্ষমা চান... এবং আপনি আল্লাহর কাছে বলেন যে.. আমি পরকাল কে...  ও ইসলামের মধ্যে যা কিছু আছে...  সব বিষয় কে আমি বিশ্বাস করি। আর এ কথা টা লাইভে এসে জনগন কে বুজিয়ে দেন। নিশ্চয় আল্লাহ  ক্ষমাশীল..। আমি দোয়া করি... আল্লহ আপনাকে মাফ করুক।এবং আল্লাহ যেনো আপনাকে ইসলামের সঠিক পথে কবুল করে।...... আমিন।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+একদিন পরে নি আন্নের হুস আইছে????,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"শুধু এশিয়া-প্রশান্ত মহাসাগরীয় নয় বরং সমগ্র  পৃথিবীর মধ্যেও করোনা মোকাবিলায়  সবচেয়ে নিকৃষ্টতম ভূমিকা রাখা সরকারদের মধ্যে আমাদের সরকার শীর্ষে থাকবে।তবে হ্যাঁ, কাল্পনিক ভাবে যদি ধরে নেন যে চাপাবাজিই হলো করোনার একমাত্র মেডিসিন; সেক্ষেত্রে কিন্তু করোনা মোকাবেলায় আমাদের সরকারই হতো বিশ্বে রোল মডেল।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"ফোর্বস সাময়িকীর প্রতিবেদনে উঠেন আর যাই হোক,করোনা মোকাবিলায় উদারতা দেখাবেন না।কারফিউ দেন,অবস্থা বেগতিক হলে সামাল দিতে পারবেন না।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+যেতে যেতে পথেপূর্নিমা রাতেচাঁদ উঠেছে গগনে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ধরবো এবার আচল টেনেকিন্তু করবো এবার হননএবার আমার জেতার পালা✌✌✌,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এতোদিন কই ছিলো এ record টা?আর কেইবা record করেছিলো?আর record এ যা আছে তাতে খারাপ কিছুই না। এটা শুধু পারিবারিক ব্যাপার। সাইদি হুজুর ভালো লোক,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+অশিক্ষিত মানুষ সেটা বোঝাই যায়।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+করোনা বাংলাদেশে আসতে পারবে না   কারণ ওবাইদুল কাদের বলেছেন আমরা করোনার চাইতেও শক্তিশালী ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"কমেন্ট পড়তে আসছে যারা বলে, তারা কি বুঝাইতে চায় জানতে ইচ্ছা হচ্ছে! আরে ভাই মন চাইলে দুইডা গালি দিয়া যা আর না হয় চুপচাপ কমেন্ট পইড়া মজা নিয়া চলে যা,এটা আবার কমেন্ট করে বলতে হয় যে কমেন্ট পড়তে আসছি? এই ধরনের কমেন্ট যারা করে তারা একটা বোকাচুদা আবাল",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আমি আপনাকে গিনা করি,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+বাকিটুকু খুলে কবে আপ দিবা?,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আর তুমি জেগে উঠো পরী জানু  সোনা ,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"আচ্ছা সে বা যারা মিডিয়ায় কাজ করে তাদের থেকে আপনারা কি আসা করেন?মিডিয়ায় এমন কোন মেয়ে আছে যারা ডিরেক্টর /সহঅভিনেতার বিছানায় যায় না?তাদের মধ্যে যদি পরকাল বোধ থাকতো, তাহলে এসমস্ত সাফা কবির পাপের শাস্তির ভয়ে পায়ের তালু পর্যন্ত ঢেকে রাখতো।সুতরাং এরকম উচ্চশ্রেনীর পতিতাদের কাছে আপনাদের ধর্মীয় বাণী আশা করা 'অরণ্যে রোদন' ছাড়া কিছু না।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+সাফা আপু তুমার চাফা ( তর্ক) গুলা নাইচ,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তওবা করো। নিশ্চয়ই আল্লাহ ক্ষমা করে দিবেন,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ভাই আপনি যেই অভিনয়ই করেন আপনি কালো হতে পারেন তবে আপনার সামাজিক কর্মকাণ্ড সবাইকে মুগ্ধ করছে।ওরা হলো পর্দার হিরো আপনি রিয়েল হিরো। এখানে অনেকে আপনাকে  বলবে আপনি অশিক্ষিত।শুধু শিক্ষিত হলে হয়  না মাথায় মগজ থাকা লাগে। যা ওদের নাই। আর হবেও না। আপনি যে অবস্থান থেকে উঠে আসছেন সেটা  কোটিতে একজন পারে না। যেটা আপনি করে দেখিয়েছেন এবং করতেছেন। আপনার জন্য দোয়া ভালোবাসা রইলো। নিন্দুকের কথা কান না দিয়ে সামনে এগিয়ে যান। ওরা আপানাকে দেখে হিংসায় মরে যাচ্ছে। মরতে দেন,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আমি তো ভেড়ী ভাবসিলাম ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+কাতলা মাছ,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"দরকার নাই তো, দেখার সখ মিটায় গেছে",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আ সু দা,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+ফেরির উপর মটর সাইকেল,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"সময়ের সেরা সিধান্ত,  মিজান ভাইয়ের নামে ফেইক ফেজ গুলা বাতিল করুন",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"এ ভাই হিরো আলম,  তোমার জন্য এক বুক ভালোবাসা রইল",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"এসেছিলাম সভ্য সমাজের মন্তব্য দেখতে ও পড়তে। কিন্তু যা দেখলাম আর পড়লাম, তাতে মেয়েটার সাথে কারো তেমন তফাৎ তো আমি দেখছিনা! স্রষ্টাকে দেখা যায়না, এটাকে অবিশ্বাস করলে যেমন মুসলমান হয়না তেমনি গালাগালি করে মুসলমান হওয়া যায় এটাও কোথাও আছে বলে জানা নেই। এসব মেয়েদের সেলেব্রিটি করে কে পাব্লিক, সুতরাং তাকে সেলেব্রিটি থেকে নামতে তো আর রসি লাগাতে হবেনা। আর একবার পঁচে গেলে সে তো বস্তাপচাই হয় । নিজেকে অতি মুসলমান বানাতে গিয়ে খারিজী মুসলমান হয়ে গেলে লাভ তো তারই হলো।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তাহসিনবেল,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তোমার হোগা মারা শেষ? কখন কি বলতে হয় এইটা বুঝে বলতে হয়? সুন্দরের ঠেলায় মুখ দিয়া যা ইচ্ছা বের হয়ে গেলে এমনি হয়। যে আইডিটা খাইছে তারে স্যালুট আমার,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"আখ খেতে ছাগল বন্দি ঘরে বন্দি লায়লা,,,,,,,,,,,,,?",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+নটি,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আরফিন শুভ র সাথে নাই কেন ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আজব এগুলা বাংলাদেশে করলে দোষ আর যখন সারা সারা রাত যেগে ইংলিশ আইটেম দের খুজে হাত মারে জনগন তখন তোমাদের মানসম্মান কই থাকে আগে নিজে বদলাও পরে অন্য কে বদলাতে এসো কথায় আসে না নিজের হোগায় গু পরের হোগায় থু থু by the way pori mem you look like Hollywood queen❤❤,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"কামাল একটা অড মাল, কাচা তাল অনেক সাদের তাই পাবলিক এখন খায়না আর পাকা তাল।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"সৃজিত ভাইয়া  জেনো অন্যো  কিছু না দেখে তাইলেই হবে,৩ মিনিট কেন ২০ মিনিট চলাও ",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সুখে থাকতে ভূতে কিলায়,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+বাদাইমার কাছে হিরো আলম কে দাঁড়িয়ে হিরো যাচাই করুন কাকে চিনে বেশি।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+তার বাড়ি কোথায়,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+সোবাই কে সবজাগাতে মনাইনা কিসের পলাতু,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সারাবিশ্বের মানুষ চিনে মজা ভালোই দিতে পারেন,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"স্যার আমরা তামিল খানদানি দাড়িমোস সহ পুলিশের অভিনয়ে একটি একশ্যান মুভি চাই,,,খুব ভাল হবে",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"আবার ওনার সাথে শুয়ে পডে কিনা,  কে জানে।। ",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সুলতানা কামালের নাতিন,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ডিবজল আর মাননার কনঠও নকল করা যায় এটা এমনাটা হয়নিত,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তথ্য বাবা কি জানে…??তোফায়েল অাহমেদ বঙ্গবন্ধু হত্যার সরাসরি জড়িত ছিলো!!ভোট ডাকাতি কইরা ক্ষমতায় বসে বাল পাকনা মার্কা কথা কও মিয়া!!,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+সাফা কবির এগিয়ে চল।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তাহলে আজ জাতির নতুন কিছু শিখতে পারছে পিয়া সাহা প্রধানমন্ত্রীর মিথ্যা বলা অনুপ্রেরণা উনিও মিথ্যা বলছেন আমি বাংলাদেশের সাধারন জনগন হিসেবে আমার একটাই দাবি পিয়া সাহা কে জাতীয় অষ্ট বীর খেতাব দেওয়া হোক জাতীয় চলচ্চিত্র পুরস্কার দেয়া হোক একুশে পদক দেয়া হোক আওয়ামী লীগের শ্রেষ্ঠ কোন পদক থাকলে অটো দেয়া হোক কারণ প্রধান মন্ত্রীর অনুপ্রেরণায় উনি মিথ্যাটা বলেছেন,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সামনে তেকে চুল তা সরাইলে কুশি ওইতাম,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"আচ্ছা ভাই ইউটিউব এ জায়েদ খানের গানের কমান্টে, এখন কমান্টে জায়েদ খানকে মানুষ এত গালি দেয় কেন???এত গালি হজম করে কিভাবে ভাই????",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সারাদেশে নির্বিচারে মানুষ খুন হচ্ছে। কোথায় তাদের সমবেদনা ও বিচার নিয়ে কিছু বলবেন। আর আপনারা আছেন রুপ যৌবন উপস্থাপনের প্রতিযোগিতায় ব্যস্ত। ধিক্কার জানাই আপনাদের।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"সামান্য তম লজ্ব্যা থাকলে তো, এই কেমেরার সামনে থেকে এরোকম ঢং করতো না।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+বাবা মা  জীবনে তরেইসলাম শিক্ষা দেই নাই,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"ফাসি চাই,",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+সাফা কবির তোমাকে যিনি বানাইছে তুমি ত তাকে ও দেখ নাই তাইনা। তার মানে তুমি আল্লাহ কে ও ভয় পাওনা। মরলে বুঝবা কত ধানে কত চাল হয়। সময় থাকতে নিজেকে আল্লাহর পথে নিয়ে আস।। আল্লাহর কাছে তওবা কর।।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তামিম ভাই মুশফিক ভাইয়ে ক্রিম লাগাত নাকি ব্যাথার মলম লাগাত,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ও সুন্দরী অপরুপা রুপবতি,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+চাটগাঁইয়া নবাব,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"ওরে বাবা! কী বিশাল বোঝা মাথায় তুলেছে। হয়েছে, অনেক হয়েছে।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"যখন আপনাকে কেউ কোন আপত্তিকর কিছু বলে তখন আপনার ও মেজাজ গরম হওয়া টা স্বাভাবিক,,,, হিতাহিত জ্ঞান ভুলে আপনিও অনেক কিছু বলে ফেলেন যা আপনার বলা ঠিক না,,,,,,এতই যখন ধার্মিক,,,,, কোন ধর্ম আপনাকে শিখিয়েছে এমন সুন্দর সুন্দর মুখের ভাষা বলতে,,,,,কারো গীবত করা কোন ধর্মে লিখা আছে,,,,,,কাউকে অকথ্য ভাষায় গালি দেওয়া কই লিখা আছে,,,,,,বরং লিখা আছে তার জন্য আল্লাহর কাছে হেদায়েত চান,,,, বেশি কিছু বললে আবার আমাকেও নাস্তিক ভাবতে পারে,,বরং আমরা তাকে গালাগালি না করে তার হেদায়েত চাই আল্লাহর কাছে,,,ভুল মানুষের ই হয়",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আমি ধন্যবাদ জানাই যে হিরো আলম কঠিন পরিশ্রম করে নিজে কে আজ সবার মাজে পরিচিত করেছে ۔۔۔হিরো আলম নায়ক না  কিন্তু সে একজন কমিডিয়ান সবাই তার ভিডিও দেখে মজা পায়۔۔۔কিন্তু জাহিদ খান ??? তিনি তো কোনো নায়ক মনে হয় না আর তাকে তো ভালোই লাগে না ۔যদি জাহিদ খান আর হিরো আলম আর  শামীম এরা যদি এক  পাশে থাকে আর হিরো আলম এক  পাশে থাকে তাহলে জনপ্রিয় হিরো আলম হবে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"ফেমাস হইছো জনগনের ভালোবাসায়কিন্তু ডাউন হইলা নিজের দোষেএতোটা দম্ভ ঠিক না,,মরলে বুঝবা,,পরকাল বিশ্বাস করোনা??নাস্তিক,, পরকাল বিশ্বাস করতেই হবে, একজন প্রকৃত ঈমানদার মুসলিম এর,,এইবার মরো",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+খুনীরা আবার ডাকাতি করে জিতে গেল,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+পশু গুলো  অন্ধ হয়ে গেছে এদের মন থেকে মানবতার ধর্ম বিলুপ্ত হয়ে গেছে এরা পারে শুধু দূর্বলদের আক্রমন করতে তাও আবার অন্ধকার থেকে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+কস্ট পেলাম,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ওই যে পাহাড় দেখা যাচ্ছে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"অনেক ভাল লিখেছেন ভাই,  কিন্তু ছাগু গুলো তা বুঝে না, অন্যকে গালি দিয়ে তারা নিজেকে খুব ধার্মিক প্রমান করতে চাই,  কিন্তু তারা আসলে রাসূল সাঃ এর শিক্ষার বিপরীত কাজটাই করছে, সঠিক শিক্ষার অভাবে তারা ধর্মের নামে ভ্রান্ত ধারণা ছড়াচ্ছে,  মুসলমানদের নাম খারাপের জন্য এরাই যথেষ্ঠ",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ওটা দের মাস আগের ভিডিও ছিল।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+গোল পোস্ট পাকা। এজন্য  যে কেউ এসে গোল ডুকাবে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আগামী বিথ তালিখে মুবি লিলিজ হবে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+অপেক্ষায় আছি তোমার লিংকটার.... বুজলে বুজ পাতা না বুজলে তেজপাতা ,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"অভিজিত বাবুও তোর মত বিদেশে থাকত।অথচ ভাগে্যর কি নির্মম পরিহাস,আল্লাহর ইচ্ছায় মৃত্যু তাকে বাংলাদেশে টেনে নিয়ে ত্রসেছে।আল্লাহ চাইলে সব কিছুই সম্ভব।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"অাবর্জনা,,,",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+অামাশা,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সেফুদার গলা,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"ওরা আজ অনেক খুশি য়ারা আমাদের ভিন্ন ভিন্ন সাধীনতার কথা বলে সমাজ টাকে তিলে তিলে, ধংষ করছে।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+সে সুবাদে তারেক রহমানের একমাত্র বৈধ রোজগার হিসেবে তার মা খালেদা জিয়ার গুলশানের বাড়ির বাসা ভাড়া। এ বাসা ভাড়ার টাকা দিয়ে তারেক রহমানের এমন বিলাসী জীবন যাপনের জন্য ব্যয় হওয়া অর্থের একাংশ মেটানো সম্ভব নয়।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+বাঘের বাচ্চা হিরো আলম ভাই জায়েদ খানকে এবং মিশা সওদাগর দুজনকে বাঁশ দেওয়ার জন্য ওটা তো খান্কি মাগির পোলা ওদের বাবা-মার কি পরিচয় আছে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এই করুণা মহামারির সময় ওরা পার্লার কিভাবে খোলা পাইলো,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+পুরাই আবুল,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+প্রেম করেছে নবী রাসুল।সাহাবারা।এবং তারা একাধিক বিয়েও করছে।।যদিও এটা সত্যনা তবুও বলবো।সে আবার বিয়ে করতে পারে।।তাতে আপনার এত চুলকানি কেনো।।মেয়েটা ভালবাসে সাঈদিকে তাকে ফোন না করে ফোন করছে তার বিবির কাছে।।কারণটাকি।।কারনটা হলো যেনো সাঈদির বিবি তাকে ভুলবোঝে এবং তাদের সংসারে অসান্তি সৃষ্টিহয়।।এটাইতো তা জনগন বোঝে।।এটা মোনা ফিকদের কাছ।।যারা আলেমদের বিপদে ফেলতে চায়,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"একই সেমিনার কিন্তু মানুষ আর মানুষে কত ফারাক.৷ বাংলাদেশী বংশদ্ভূত নিউজিল্যান্ডের নাগরিক ফরিদ আহমদ।প্রেসিডেন্ট ট্রাম্পের কাছে যেখানে প্রিয়া সাহা নিজ দেশের নামে একগাদা বানোয়াট মিথ্যা তথ্য দিয়ে এসেছেন। নিজ স্বার্থের লোভে বিক্রি করেছেন দেশকে। সেই অনুষ্ঠানেই অনন্য নজির স্থাপন করে এসেছেন একজন মুসলিম। তিনি নিউজিল্যান্ডের বাসিন্দা ফরিদ আহমদ।অন্যদের পাশাপাশি তিনিও ট্রাম্পের সঙ্গে দেখা করার চাঞ্চ পেয়েছিলেন নিউজিল্যান্ডে সাম্প্রদায়িক সম্প্রীতি তুলে ধরার জন্য। তিনি নিজ দেশের বিস্তর প্রশংসা করেছেন।সাম্প্রতিক সময়ে ঘটে যাওয়া ক্রাইস্টচার্চ মসজিদে হামলায় তাজা ঘা নিয়েই তিনি সেখানে উপস্থিত হয়েছিলেন, যে হামলায় ফরিদ আহমদের স্ত্রীও শহীদ হয়েছেন। কিন্তু সেটি নিয়ে বিরুপ কোনো বিষয় উপস্থাপন করা তো দূরে বরং ট্রাম্পকে ধন্যবাদ দিয়েছেন সে হামলার পর তাদের সহযোগিতামূলক মনোভাবের জন্য।ফরিদ আহমদের এমন ভূমিকায় প্রসংশা করেছেন নিউজিল্যান্ডের প্রধানমন্ত্রী জাসিন্দা আরডান। বলেছেন, ফরিদ আহমেদ এমন একজন মানুষ, যিনি মানবতাকেই এগিয়ে নিয়ে যাচ্ছেন।মজার ব্যাপার হলো ফরিদ আহমেদও কিন্তু বাংলাদেশি। নিউজিল্যান্ড তার দেশ না হলেও তিনি চাননি",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আপনার শ্রমিকদের বেতন দিন,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"উত্তরে সাফা বলেন, ‘পরকালে আমি একদম বিশ্বাস করি না। আমি আসলে যেটা দেখি না, ওটা আসলে কখনো বিশ্বাস করি না।সে ভুল করে এরকম কথা বলতে পারে না।তার কথা শুনেই বুঝা যায়,সে ইচ্ছাকূত ভাবে সুন্দর করে যুক্তি দিয়ে এই কথা বলেছে।তা না হলে- ""একধম"" বিশ্বাস করি না।আমি আসলে যেটা দেখি না, ওটা আসলে ""কখনো"" বিশ্বাস করি না, এই কথা শুনে বুঝা যায়, সে এখনো পরকালে বিশ্বাস করে না।যদি তাই না হয়,এরূপ ভাবে বলা সম্ভাব হতো না।আমি খুব ভালো ভাবেই জানি এর কোনো বিচার হবে না বাংলাদেশে!কেউ হয়তো চোখেই দেখবে না!আমি ভাবতেই পারি না এরকম কথা মুসলমান ঘরের কোনো সন্তান বলতে পারে!এদের নাম লিখতে ইতোস্থবোধ হচ্ছে,সানাই বা সাফা কবির বা এদের মতো অনেকেই যে সব কাজ কর্ম বা কথাবার্তা বলে,তাতে কি বুঝবার উপয় আছে?এদের পরিবার আছে? না পরিবারের কোনো শাসনবিধি আছে?এরা কী কোনো সমাজে বাস করে, না সমাজের বাইরে এরা?এদের জন্য কী? দেশের আইন আছে।নাকি আইনের উর্দ্দ ওরা?আমরা যা দেখছি যা সামনে হচ্ছে,যাদের এই সমাজে এই বাংলাদেশে মাথা উঁচু করে বাঁচবার কথা।আজ তারা, এদের মতো নোংরা নাস্তিক লোকের কাছে মাথা নিচু করে রাখতে হয়! কারণ এই দেশের আইন ব্যবস্থা নোংরামি ও ধর্ষণ এইগ",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"আ লা হাওলা ওলা-কুয়াতা ইল্লা বিল্লা। আপনার মত crush এর থেকে,জাতি এরকম নাফরমানি কথা আশা করে না।।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"নামাজ পড়, গান বাজনা বাদ দেও মরণের পর কঠিন শাস্তি হবে",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+কিউটি  আমি যখন প্রস্তাব নিয়ে গেছিলাম তখনতো এত সুন্দর ছিলা না ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+দোয়া থাকতে চিকিৎসার কী দরকার??? আল্লার কালামের চেয়ে কী চিকিৎসকের পাওয়ার বেশি নাকি?,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"তাড়াতাড়ি লাফ দাও না, আমি নিচে দাঁড়িয়ে আছি তো",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"সংখ্যালঘু রাজনীতির সরল সমীকরণঃ সুসময়ে বাঙালী অসময়ে হিন্দুত্বসত্যিকথা বলতে বাংলাদেশে সংখ্যাগুরু জাতির লোকেরা মারাত্মকভাবে বৈষম্যের শিকার। ১৯৪৭ সালের আগে বাঙালী মুসলমান অভিযোগ করত যে চাকুরী বাকরীতে তাদের জায়গা দেয়া হয় বর্ণহিন্দুর আধিপত্যের কারনে। তখন তাদের প্রতিযোগিতা ছিল মুলত বর্ণহিন্দুর সাথে। ক্ষমতার দ্বন্দ্বের সমীকরণ ছিল বর্ণহিন্দু বনাম মুসলমান। প্রেক্ষাপট পরিবর্তন হয়ে গেলেও এই সমীকরণ ভারতে এখনো চালু রেখেছে বিজেপি-আরএসএস। কিন্তু আমাদের এখানে ১৯৭১ সালের স্বাধীনতার পর মুসলিম জনসংখ্যার সংখ্যাধিক্যের ফলে দ্বন্দ্বের সমীকরণে আমূল পরিবর্তন এসেছে। এখানে দ্বন্দ্ব মোড় নিয়েছে রাজনৈতিক ও মতাদর্শিক লাইনে। আওয়ামীলীগ বনাম আওয়ামীলীগ বিরোধী শিবিরে রাজনৈতিক দ্বন্দ্ব এগিয়েছে মূখ্যত। সাইড লাইনে থেকেছে বামপন্থী ও ইসলামপন্থী দলগুলো।গত ১০ বছরে বাংলাদেশে যে পরিমান রাজনৈতিক খুন, নিপীড়ন, জেল, মামলা, হামলা হয়েছে তার ৯৯% হয়েছে রাজনৈতিক লাইনে, যার ভিক্টিম হচ্ছে সংখ্যাগুরু জাতির লোকেরা। কিন্তু আমরা কখনোই এই বিষয়কে ধর্ম বা ধর্মীয় পরিচয় দিয়ে বিচার বিবেচনা করি না। কাউকে কি বলতে শুনেছেন আওয়ামী লীগার মুসলমান কর্তৃক বিএ",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ঐদেখ আর এক লালি সে বলে পর কাল  চিনে না। এদের  কিছু  কর।। না হয় আমও যাবে চালাও যাবে সরকার কে  বলচি ধন্যবাদ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আমাদের ম্যাংগো স্কোয়াড এর স্কোয়াড লিডার শামীম হাসান সরকারের নতুন জমজমাট গানটি শুনতে ঘুরে আসুন- (তার ইউনিভার্সিটি লাইফের ক্রাশদের উদ্দেশ্যে করা গানটি)- https://m.youtube.com/watch?v=WnRmHf_qImQ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আ পেন্নো হুলি হালায় হি গরর পরী?না বাচ্চে আগজছি? মগদামি তোমাত্তুন মান্নে বেক্কানি সিগদনদে।আগে তরে হুব গম পেদুঙ।Nice baby...looking beautifull,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+সিনেমার এডিটিং বাজে ছিল*ভারতের মোঃকালাম হলে ভাল হত**,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+একে এদেশ থেকে বিতারিত করা হোক।।।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+কমেন্ট পড়ে যা বুঝলাম। মিথিলার যদি আবার ছাড়াছাড়ি হয় তাহলে বিয়া করার জন্য ছেলে অভাব হবে না,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+যে ভাবে সে অদেখা জিনিসকে বিশ্বাস করে না ঠিক তেমনি তার অদেখা তার বাবা সো বাবাকে ও অস্বীকার করা রাইট হবে তাইর ক্ষেত্রে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ওদের কে আইনের আওতায় আনা হোক। বিচার চাই।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এই বিক্রম কথা কইলে মনে হয় কি হ্যাতের বার মাস সর্দি লাইগা রইছে। বাট মিথিলা ইজ গর্জিয়াস এভার।।,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+এত দিন যা নীরবে ছিল আর থাকতে পারবে না এখন শুধু লাফালাফি করবে ,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+তোমার কাচল কালো কেশ। আমায় পাগল করেছে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+মশার ভন ভনানিও এই তামাশা থেকে ভাল,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সা৷ মা। জি।ক। দূ।র। ত্ব।  ব। জা। য়।  রে। খে।  ক। মে। ন্ট। ক।রু। ন।তা।  মা। শা,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"পোস্ট টা কাকে দেখানোর জন্য করেছেন?  আমাদের জন্য না উপরওয়ালার জন্য,  আপনিই তো বললেন আল্লাহ তায়ালা সব জানেন, তো আল্লাহ কে দেখানোর জন্য তো পোস্ট দেওয়া লাগে না। তিনি অন্তর্যামী,সর্ব শ্রোতা, সর্বজ্ঞাতা।৷ তিনি সব জানেন,বোঝেন,দেখেন। যেহেতু আল্লাহর সাথে শিরক করেছেন।যেহেতু তার সত্তা নিয়ে প্রশ্ন তুলেছেন , সেহেতু নামাজ পড়ে তার কাছে খাস নিয়তে তওবা করেন, আল্লাহ চাহে তো আপনার মতো নাস্তিক মূর্তাদদের ক্ষমা করা তার কাছে ওয়ান টুর ব্যাপার। আর ভবিষ্যৎ এ কথা বলার আগে একটু কষ্ট করে মাতলামি টা কাটায়ে নিয়েন।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+ও মাই কিয়ট সোনা,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+সবকিছুর দাম উর্ধ্বগতি আার গাঁজার দাম কম হয় কেমনে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ভাই Mimi fashion & beauty এই নাটক কোন ইউটিউবে আসেনি। অপেক্ষায় থাকলা  link এর জন্য,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+মুখশ পড়া যৌনকর্মী রা আরো কতকিছুই তো বলবে❗কিছু কিছু লাশ আছে যাদের কাপন ছাড়াই দাফন হয়ে যায়কারন কি জানেন❓কারন হলোআল্লাহর অভিশাপসামান্য একাউন্ট হ্যাকের জন্য তুই সৃষ্টিকর্তা কে অসন্মান করলিআবার মানুষ এর কাছে ক্ষমা চাস কেনআল্লাহর কাছে চাও❗❤,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+একটাও পজিটিভ কমেন্ট পাইলাম না কিন্তু কমেন্ট পড়ে ব্যাপক বিনুদুন পাইলাম ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আহা ভাবী,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"দোয়া করি, ভবিষ্যতে স্মার্টনেস দেখাইতে গিয়া যেন মুখ ফসকে বেমালুম কথা বের নাহয়।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সিরাজুল আশেকীন সাজুক tmr naikar almost sob e dekha jacche.obosso naika bole kotha,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"ইমাম মাহদী আসার পূর্বে প্রায় ৭০টি আলামতেরকাছে হাদীসে বর্ণনা আছে। তার মধ্যে প্রায়৬৫টি পূর্ণ হয়ে গেছে। এর কয়েকটি তুলেধরলাম --১.মানুষের ধন-সম্পদ বৃদ্ধি হবে (বুখারী)২.মানুষ চুলে কলপ ব্যবহার করবে (আবু দাউদ)৩.ঘন ঘন ভূমিকম্প হবে (বুখারী)৪.(বিনা বিচারে) হত্যাকান্ড বেড়ে যাবে (বুখারীও মুসলীম)৫.ঘন ঘন বাজার বসবে ও মহিলারা সর্বপ্রথমসেখানে ঢুকবে (বুখারী,মুসলীম ও মিশকাত)৬.(পুরুষের তুলনায়) মহিলাদের সংখ্যা বৃদ্ধি পাবে(বুখারী ও মুসলীম)-এছাড়াও আরো রয়েছে,-ঘন ঘন বজ্রপাত হবে। বিভিন্ন এলাকার মানুষেরযখন পরস্পরের সাথে দেখা হবে, তারা বলবেগত বজ্রপাতে তোমাদের এলাকায় কতজন মারাগেছে,-সুদের ছড়াছড়ি হবে,-জ্বীনা-ব্যভিচার (প্রেম -ভালবাসা,অবৈধসম্পর্ক,পরকীয়া) বেড়ে যাবে,-সময়ের দ্রুত চলে যাবে (বরকত কমে যাবে),-গান-বাজনা ব্যাপক বৃদ্ধি যাবে ও তাকে হালাল মনেকরা হবে,-মদ্যপান বেড়ে যাবে ও তা অন্য নাম দিয়ে বিক্রিকরা হবে,-আকাশ থেকে (স্যাটালাইটের মাধ্যমে) ফেতনাবর্ষিত হবে,-মুসলীম উম্মাহর একদল মূর্তিপূজা করবে (বুঝেনেন!),-দাসী তার প্রভুকে জন্ম দেবে (মেয়ে তারমায়ের সাথে দাসীর মত ব্যবহার করবে),-গায়ক,গায়িকা -গায়ক,গায়িকা (Singers),নর্তকী(Danc",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+কাফেরদের কে হেদায়েত দান করেন।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"বাচ্চাদের খাবার সামলে রাখুন,,",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+হিরো আলমের বিরুদ্ধে যে কথা বলবে সেই একটা খবিশ,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+সরকার কোন লবা ডা ফালাইতেছে???,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"বিশ্বাস বিফলে যাবে নাহ, কথা দিলামএই লকডাউন এ বেকার না থেকে ১৫ মিনিট কাজ করে ৫০০ টাকা এর উপর ইনকাম করুন ঘরে বসেই। এটি WP certified site। তাই ১০০% পেমেন্ট Guarantee। জানি ফেক সাইট এর ভিড়ে এই সাইট trust করতে সমস্যা হলেও আমার মত শেষবারের মত চেস্টা করে ডেইলি ইনকাম করুন। বিস্তারিত লিংক ➜  https://earn2tk.blogspot.com/#31689  ",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"জানো,পাগল হয়ে যাচ্ছি, কি লিখবো ভেবে! কি লিখলে তোমার আমাকে  মনে পড়বে। আমি কিন্তু তোমার ফ্যান নই, কিন্তু তার  চেয়ে অনেক  বেশি। কিভাবে বোঝাব তোমায়? শুধু বলবো,আমি  সেই জীবনানন্দের  বনলতা সেন।যখন  তুমি খুব শ্রান্ত -ক্লান্ত, তখন পাখির  নীড়ের মতো চোখ  তুলে,এতোদিন কোথায়  ছিলে? ",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"নিশ্চই আল্লাহ অতি দয়ালোপাহার সমান গুনাহ আল্লাহ ক্ষমা করে দেনযদি বান্দাহ তার ভুল বুঝতে পারেএবং মহান রাব্বুল আল-আমিনের দরবারে ক্ষমা চায়আল্লাহও তাকে ক্ষমা করে দেনসাফা কবির নিজের ভুল বুঝতে পেরেছেনহোক তা ক্যারিয়ারেরর জন্য নয়তোসত্যিমহান আল্লাহ অন্তরজামি তিনি সব দেখেনসব জানেনসাফা কবির মহান আল্লাহর কাছে ক্ষমাচেয়েছেনআল্লাহ যেনো তাকে ক্ষমা করে দেনএবং হেদায়াত দান করেআল্লাহ যেন তার ইমানি শক্তিকে বাড়িয়ে দেনসবাই তার জন্য দোয়া করবেনআমরা আসলে ভুল করিএকজন মানুষ সে হয়তো একটি কথা বলে ফেলেছেসে তো ক্ষমা চেয়েছেআমাদের অভ্যাস হলো কেন ভুল করবে?কি জন্য করবে?যখন ভুল করেছে তখন কেন ক্ষমা চাইলোনা? ইত্যাদি ধরনের প্রশ্নতাছাড়া সাফা কবিরের ভেরিফাইড ফেইসবুক পেইজে অনেকেঅশালীন গালাগালী, ধর্ষনের হুমকি ধমকি, নাস্তিক ভাষায় প্রকাশ করা যায় না এমন সব গালীআমাদের আসলে কমন্স সেন্স নাইসে একটা কথা বলে ফেলেছেএবং সে আল্লাহ তা'য়ালার কাছে ক্ষমাচেয়েছে তাকে ক্ষমা করার মালিকআল্লাহ তা'য়ালাআপনি আমি নইতাহলে কিসের এতো সমালোচনাহে সে একজন আলোচিত ছোট পর্দার তারকাতাইজন্য তার কাছ থেকেভক্তরা এমনটা আশা করেনিকিন্তু আমি একটা বিষয় মেনে নিতে পারলাম নাএকজ",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"বরং আমরা হূত সর্বস্ব হয়ে পড়লাম।তোমরা যে পানি পান কর, সে সম্পর্কে ভেবে দেখেছ কি? তোমরা তা মেঘ থেকে নামিয়ে আন, না আমি বর্ষন করি? আমি ইচ্ছা করলে তাকে লোনা করে দিতে পারি, অতঃপর তোমরা কেন কৃতজ্ঞতা প্রকাশ কর না? তোমরা যে অগ্নি প্রজ্জ্বলিত কর, সে সম্পর্কে ভেবে দেখেছ কি? (ওয়াকেয়া ৬৮-৭২)",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এভাবে অর্ধেক ঢাকার মানে কি? ঢাকলে পুরোপুরি না ঢাকলে একবারে ওপেন ছবি তোল,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"তাইতো বলি কেমন যেন খালি খালি লাগছে আমার, ঠাণ্ডা গরম লাগছে। Shariful IslamTanvir AhmedTanmoyRupam PaulAntu PaulMd Didarul IslamWaliul Islam Nice",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+কাকরার খামারের শ্রমিকরা বেতন না পাওয়াও কি গুজব না কি ভাই..?,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ওরা তো সাংবাদিক না ওরা সাংঘাতিক।,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ভিডিও টা জোস এত চিল্লাচিল্লি করছো কেন,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+অাহানুনুর অাগায় পানি চলে অাসলো তোমাকে দেখে,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+এগিয়ে যান ব্রাদার শুভকামনা রইল,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+আইডি চলে যাওয়াতে আল্লাহর নাম মনে হইসে তাইনা,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+নাজির পুর পিরোজ পুর বৈঠা কাটা,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"সেন্স অব হিউমার -আপনি বলিউড একটি সিনেমার অফার পেলেন,আর বাংলা টেলিফিল্ম ২টার কোনটা বেছে নিবেন।",NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আসো খেলবো খেলা হবে,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+নিজে তো অলরেডি পাগল হইছে আমাদের ও কইরা ছাড়বে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এতের হাত ধইরা জাতিয় নির্বাচনে খাইচে ধরা এবারও খাবে ধরা। জিতবে আবারো নৌকা,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"জি,,,75,,,ভাই আপনিতো এই কথাটুকু বলে পোস্ট দিলেই টাকা পান,,আমরাতো পাইনা।",CYBERBULLYING,NOT CYBERBULLYING,False Negative
+কুয়েত থেকে দেখতে ছি,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আমাশা,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+মাসাআললাহ ভাই জান কেমন আছেন এইটা মালায়শিয়া কোন জায়গায়,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ছবিটা কি বেহেস্ত থেকে তোলা হয়েছে?,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+এসব ঠিক না ভাইআমিও ডিনারে পার্টিসিপেট করতে চাই বাট লোগো কে বানাবে,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+এই মেয়ে তুমি সবসময় বউ সেজে থাকো কেনো?,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+আরে ও তো একটা পতিতা। আল্লাহ এই পতিতাকে হেদায়েত দিন। আমিন,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ত ঢাকা কি করোনা থেকে মুক্তি পাবে এখন??আপায় ত ঢাকায় গেচেশালার বাংলাদেশের সিলেব্রেটিদের তামশা দেকলে অজ্ঞান হওয়া ছাড়া উপায় নাই,NOT CYBERBULLYING,CYBERBULLYING,False Positive

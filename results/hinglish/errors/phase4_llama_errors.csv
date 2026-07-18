@@ -1,0 +1,595 @@
+text,model,true_label,predicted_label,error_type
+Yaar ye boht koi haibatnak looking chipkali hai. I have spotted one just like this for the first time in my bathroom as well and I'm terrified. Are they mutating?,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+First time Bo ever told me she loved me as her brother was at Sundari. *Kix’s gaze is distant.* It broke her. She lost so much there. I can see why Ore tells you to stay away.,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Hope Bollywood now knows who is Sushant Karanjohar AliaBhatt SonamKapoor SwaraBhasker,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Massi ki jai ho😍 Maa v bhakt hai kya? Par mein teri bhagwan ka dushman hun😠,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tension mat ke suwar...tujhe bhi apne paida hone par saram Aayegi Ayesi bhayanak mout marega tu...baksa nhi jayega tu randi ka paida..teri maa bhi tujhe saram hi kregi gufa ki paidaish,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+SOMEONE ~ yaar tere behen kitni cute hai... ME~ kuttiya cute hoti hain...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Do takay ki ghulam aurat, apni bakwas band kar. Yeh na ho kay koi teri aa kar bakwas band karday. Y...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+The Shameful Vilification Of Rhea Chakraborty- by Nidhi Razdan - NDTV ...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+sare SRK fans aisa hi Randi rona karte h kya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Wake up Guys Stop Idolizing people like TaapsePannu sonamkapoor SonakshiSinha SwaraBhaskar who're supporting Rhea t...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kitne bar there chut Ka Pani nikalwaya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Girls Now a days: Saas: Ye Teri maa ka ghar ni ha Bahu: Hn tu kon sa teri maa ka ha chup kar bhudiya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Man on FB Messenger - Pls reply me I’m a decent man be my friend Me - Man - Randi saali reply kar varna dekh le kya karta hu,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+bhag teri maa ki choot.. bandar modi ji ban gaya jii ke bache teri behan ka yaar h...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abe rndi ke AUald sale Teri maa ke gaad ke ched mein apana lauda daal ke teri rndi Bhosdiwali maa...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kya Re gandu...Ghumne hi gya hai...Pd gyi thand match hrwakr?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Jab urat hi bawa hath sali ka sath kash karti ga,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Tu bhaio randi rona kis baat ka dala hua ha.ajeeb yen hai batsman ka kaam banta ky daikhay throw kis side ho ra even Fakhar bhi accept kar ra...pehli dafa thori e hua MSD 2,3 dafa kar chuka aesa .. common sense ki baat hai batsman ka kaam hota ky throw ki taraf nazar rakhay",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+abey ham tum bhi ladki hain 😂😂 vaise hoti to kamini hi hain,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Aisi sharyri sirf arfa bna hi bna sakti hai 🤣🤣🤣.. Sasta nasha karke bhaithi h 😂😂 Haina kamini JasminBhasin Jasminians,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chalo yeh btao agr apny khna ho Ap kesy ho punjabi me to kesy kaho gi 😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Andher nagari chaupat raja, take sher bhaaji, take sher khajaa. Par Modi ji hain ki maanate nahin, chau...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Sarkari paisa Baap ka maal hai kya? These poltcns must pay from their pocket. Cc , CJ PUNJAB AND HARYANA HIGH COURT. Hon'bles , is there no one to stop this loot by our self seeking, political Luteraz ??",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"bahut sahi nanga kiya tha ko , ye aapiya wo hi he jo 370 k benefit bata rha tha ...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Why was sandip singh in contact with zarina wahab ??? justiceforSushanthSinghRajput ArrestRheaNow ArrestPithani...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kub jama kar chod rahi te mari sanskari mal,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Nahe randi ka matlab woh hai jo sab smjhte jo orf am mein bola aur samjha jata hai laken jinkley likha hai koi galat to nh likha on randiun kelye,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tere jaisa mangnewalo main se nehi hoon jo mera boss rehga....khud hi khud ka boss hu be bhosdike...tere jaisa dusro ki under main kaam karnewala chuthiya nehi hoon,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri ye baaten sabit karti hai k tu pakka kisi katmulle k teri maa...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Wah Khalid bhai .Beautiful .Now Damgarha jana padega,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Teri ma ka bhosada to muslim ladki rehna chahiye thi na hindu k ghr me isme kya problm tha re randi k bachhe,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+aise hamale hote rahege. Aise Randi ki ulade sarkar chalayege. Jitane bhi Madharchod sarkar me lutere hai salo sab ko nakalsi mar dale to accha rahega. Akhir Nakalsi kyu hi. Sarkar me jo log hai unke wajah se ye log hai. unpar jo atyachar ho raha hai usi ka natija hai .big think,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+seeing the hawaas kaa pujaari doing nanga naach be like..... neutrals are bashing him,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aadhe se jyada log Kerala mai phokat baithe hain par ghamand pure brahmand ka hai ki bhai we are Gods gift to Mankind..I mean kaunsa maal phoonkte hai yeh log..43yrs of their rule n Kerala is become famous for rectumgoldscam solarscam saritanair sex scams,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"अबे पप्पू आ गया, औकात पे तेरी औकात यही है!। दम तो कुछ है नहीं, सिर्फ EVM पे randi रोना कर!🤔😂😎😎",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Usse bhi sabse hard punishment milni chahiye... kisne right diya hai usse kuch bhi likhane ka !!!...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Do you say batsman cheated when he switch hit. Ja kabaddi khelo bhai tumlog aur ye randi rona bandh karo 🤦‍♂️,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka raj gaya ab ganbu. Italy jaa kar maalish karwa ab tu aur ranbe chob.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Addy boy giving intro to the most wanted crew of Ruksar subhan Allah..chudail is with crew👿👿👿👿👿👿 obviously we kno...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Bhaiyuu acha schi schi btao...abhi Kya kr re ho...Apni moti baby ko miss kr re ho hme pta h....Ek Kam kro Star Gold p Movie aari h apki gadhi ki...Daaka...so dekhlo.. Aur ye govt office Visa Office hi h naa😝😝 Mujhe btado kisi ko ni btaugi,😅",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kuttiya ko Diljit bhai bhav nhi deta toh aagayi SidNaaz pr bokna ka liyaaa.. but Miss Kutiya Sid Sana tujha roti nhi dalagaa both r ignor tum jasiyo ko.... Tujha bhagna k liya Unka Army wala fandam hi bahut hai..... 💪,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Khubsurat to wo Aurat hoti h jiske under haya ho Warna chehre haseen to tawaifon ke bhi hote h,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Big superstars ki randi unke lund ke piche bhi hit na de paayi 😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Bunny chuthiya tha, usko holi vaali raat hi naina se pyaar ho gaya tha. Saale ne dil ki sunni hi nai😬",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+chuthiya kyon apni Maa ke upbringing ki beijjati kara raha he? IT cell wala tere ko corona time mei bhi dekh mere 1p yani tere india ke 2 rupaye kamane ki help to kar rahe he,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri ma ka bhosda aur sidnaaz fd ki mkc bhadwi apni maa ko tag kar shehnaaz ko nahi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Rhea ki bail pe jo bullywood gandu khush ho rahe hai, unka khushi ka raaz ye hai hi unka wholesale supplier aa gai,...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Rahul Gandu say His Mother is Gadhi he is mewl (MIX WITH GADHA KHOTA),Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Raste ka maal hai saste me hi hoga,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abbe gadha ya gadhi you don't cry please hota hai,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Faisalabadi khubsurat Khusron k shoqeen hain tum jaise Tofaani khusron k nahi,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Desh ka GADDAR Modi GADDAR Why wasting tax payers .obey When .anority of people below poverty New Parliament Centra...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"So true, isko to chappal khol k maarna chaiye. BoycottBollywoodFilms tharkimaheshbhatt BoycottKaranJohar",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Oo madam, twhy dont u undrstand that this is all due to over population of India. Jinki aap log najayaj aulad ho unko population kum krne wale kanoon laane me dikkat hai,..aur islie ye ..aur agar ye gov. law laegi to randi rona rone wale aap hi honge.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Main toh GodiMedia ko dalaal, aur bhadwe samajh raha thha, lekin kal asliyat pata chali akhirkar yeh chuthiya_hi_hai same_on_dalaali same_on_up_cm",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aur Tu Randi ki aulad hai.....aisa bhi bolna chahiye tha.....kaise Tu police me rha re gandu?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Chutiyonka Sardar, Pappu can you pl understand that ur gandu dada Nehru handover huge part of India. U...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Nanga kr diya Bollywood walo ko ek Arnab ne .. BoycottLaxmiBomb BoycottBollywood BoycottBi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Jinne Lawhore ni wekhya o whore ni banya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Mtlb tu apni hi ammi ka hd bana raha hai ,sahi hai mere laal tu ghar ka naam gufa mei...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Jo 4 photos dipika ne lagayi ha kya slut shame ha tu mujhe bata,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Nhi teri maa ka 4th sorry sorry 8th pati aaya tha,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kuch b krlo...tumhari pol to kholega hi Arnab..... ek ek ko nanga krega...... u...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aisi ammi ko to mere daftar aana chahiye hisaab ammi ko nanga hone ke baad hi milta,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tijjani Gandu and Habu Tabule during final PDP Mega Rally in Ondo State today PDPOndoFinale OndoIsBetterWithPDP...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Shame on you congress and Amrinder, Nothing worse than thiscould happen in community, known to be brave and self respect loving,, kya ab daulat,Nasha,Maal paani ke laalach ne sab nasht kar diya h 😡😭😭",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Rhea ek rendi hai tumhe dikhta Nahi usne ek super star ko mout De di CBI ke samne bahut Kuch bola .bahut Ba...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+This is what happens when they compare edible foreign sex products with asli desi herbal maal.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+salman khan aur karn johar ka paltu nikla tu bhi.. Sirf paisa hi sab kuch h na... Aaja aaj k bad teri...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"lol - yeah, randi, we all know where your ""Dr"" credints came from. Fauci got his in a much more demanding curriculum.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Girls be like🤭 bore hori hu, baal kaat leti hu, fir chote baalo ka randi rona krungi😍😍",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Modi chasing a certain architect lady while he was CM of Gujarat and his lieutenant shah tapping her calls n sending police personnel to spy on her. Where is she by the way? Ye usse bhi Sengar na jaise apne victim k father ko marr diya tha,kya wohi toh nahi huwa uske saath bhi?",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri Zuban Teri Maa ka pata batati hai k kis kis se lagta k tum ko nikaanla hai is randi ne 😂😂😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Ye Itely ki Randi Ye 💰 Money Hindustan se Loota hai And LOOT Kar SwiSS 🏦 Bank me Dal Diya tha So Gandhi families nahi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kitne main becha apna imaan mr. Khaajdeep? You do whatever you want to do but we as a c...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Me: why r u cracking jokes on hindu gods VD: Is your faith so rattled, weak? Me: teri Maa ka bh**** VD: why r u abu...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Break ey ga kavalsindhi nen istha randi attili sathi garu,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+FIR hotay hi corona hogaya Aysay kitnay may biki thi... Rate bata do.... बिकाऊ_मीडिया,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+So govt wont make MSP LAWS as per this law if you are duped by CORPORATES you can't go to COURT still bhakts ask what is wrong with this law 🤣😂🤣😂 Kon saa maal fookte ho bhai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka yaar jo walk ker raha hota hay .,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Wohi randi rona kerna tha jo sirf her hall me kerta rehta hai,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Abe oooo bina l.nd ka baap sa paida hua naali ka l.du lassan Aisa g..d mai dan...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Lawde tujhe jara sa bhi idea hai Tu apni profile name me Bhagvan ka name likha or mere pass...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+do u know the meaning fo zero mjhe lgta h teri maths bhut week hogi ya tune pdai nh kri h...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri Ammi ki chut ke hain halala ki paidaish,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Sahi kaha kauve, tabhi toh EVM ka randi rona band kar aur ghar pey tere pillu key sath khel.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Iski maa Ka Randi Rona Kabhi band nHi Hoga , chinalka hai ye",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Ye twitter waloun ka karobar medical students ki Waja se chalta ha,,,itne randi ronay hen inke khatam hi ni hotay .",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+I would LOVE to KNOW WHY it's ok for trump's extra marital whor...females to have ABORTION...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+BOL NA AB HARAMKHOR GHADI DETERGENT KHANE WALI KUTTIYA .,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Parajay sunishchit hai A b evm ka randi rona shuru,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Na na, discount ke baad toh already actual price se upar rehti hai fees. Jiska maal nahi bikta wo % of seats left update karta rehta hai. 😂",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chal phut bhosdike... teri maa ki chut me bhalu ka lund.. sale m...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"AMEEN SUMA AMEEN YA RABAL ALAMEIN. Beautiful duaa , ALLAHA KAREEM HAMESHA SALAMAT RAKHE..AMEEN.",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Chuthiya captaincy again kuldeep , krunal at this point",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Doodh piya teri maa ka ghar पहुंचेगी to dekhna sikud ke sukha aam bana diya maine teri maa ka doodh,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ja teri maa ka gharak wait kar raha hai!! 😆😆,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sonam kapoor are you watching daily news? sonamkapoor looking what a girlfriend can do. Don’t blame the girlfriend...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"The price of being a TWelebrity: Accounts get hacked all the time. Gelukkig weet ons, ons André sali so iets doen nie...",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Agar rhea Chakraborty se fursat mil jaye to tho...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ko 12 ka shauk h tabhi tu suwar nikla hh apni maa se puchiyo ki baki wale tere baap kha h k...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aabe bhosdike tuze cricket Ka C bhi aata hai kya Chutiye lavde ek all-rounde...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Guru has literally no intrest in this song nd this chipkali😊 His reactions are like ye gana mera nhi mere mr. hamshakl ki hai, nd she tries 1000 times to get some bhaav, but he has 0 intrest😂😂😂she has lost her self respect 😏👍🏼",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhan choda tu koi changer ho bhan chod ksi randi ma da bacha tere kavari nu lun mara bhan yakha,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+nhi 😭👎itti cute se to ho👎😭moti thore,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Koi bhi mader chod EVM le Kar guum rha jaise Randi khane ki Randi ho EVMs,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"When Antonia gandu (ghandhi) family fills fever, chalo America treatment karane, when Americans diagnose with sever...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bc..ye free ka kya lafda hai...what is free in this world...sab free de do aur phir randi rona karo ki center paise nahi deta,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tum logo ki oqaaat na loota howa maal wapis leneki hai aur na hi NRO dene ki. Logo chutiya banana band karo.apna time pora karo aur ghar jao..,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+To tab vo congress ka joota👞👞 chaat rhi thi aur aaj bjp ka joota👞👞 chaat rhi hai. Kuch khas farak nhi aaya iss kamini mein. Tab bhi kutiya🐕🐕 thi aur aaj bhi kutiya🐕🐕 hi hai. 😂😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"phir aathey hai , randi rone ke liye",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Yeah abid raza bc ik badmash hy or ha tu kutty teri bi maa ka bhosdra,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+agar amit shan ne thokne ke order de diye na to sabse pehle tu randi rona royega ki ye galat h...power ka istemal galat go kr rhe hain....abe ch..ye...tum jaise logon ki waja se se ye sab aaj ki date me bhi ho rha h....aur sun tu khud ghuma ke le..bsdk...tmkc..,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Molana Teri maa ke choot may pooray Hindustan Ka lora...Kisi kuti maa Kay bachay....,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Lallana randi teri aisi gand marunga na bhadve sochte rahega kya bhagwaan ne piche ched kya isi liye diya tha kya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : Bappa, Give this pure soul justice ❤️ ganpati bappa morya 🙏ArrestPithani justiceforSushanthSinghRajput",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri ammi talented nikali sabka rate tere ko bata ke beji hai.....but bo...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kutti k bachy teri maa ka yar jo Indian intelligence se mila howa hai Jo Pakistan ki maa chod raha hai us ka kia?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ko chukla hijde ne choda to Tera Baap pregnant kaise ho Gaya Ye dekh Te...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri MAA KA BHOSDA MARU MADARCHOD SASTI RANDI KI AULA...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Gand fat gyi kya ...ab nanga hokar nacho aajtak walon😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Haram ki aualad ye kon tha isako kyu mar diya randi ki a...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+गदराई हुई तो ऐक मात्र तेरी अम्मी हि हे जो तेरे बीचतर पे आके तुझे दे सकती हे क्यू कि पूरे हिन्दू मोहल्ले मे वही सबको दिन रात आगे पीछे देती हे तो तुझे कैसे नही देगी 100_200तू भी दे देना,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Udti hui gadhi pe jannat ki sair ufff ye to bada wala feku nikla . Modi to fir bhi chota hi hai😂😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aur teri maa ki choot me Modi aur Amit ka baaja.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Election Commission ko to deti hai Bhar Bhar kar Har Election ke Pahale Galat Slut Affidavit. Aur Yahan Ke Sudhh Bharatiye Sanatani Hindu apni Bhabhi Mummy Aunt Bahuraani ko Godi mein Baitha kar Man Bhar kar Truti frooti Hinglish Gaaliyan sunate hain Hansate Maaf karate huye,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : What a super joke of the day from gandu Rahul...isiliye to iska name papu pada hai...yato sayad Rahul aapne dada nehr...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Shukla kal nanga bhi task kare tu bhi isko support Karo. Lekin isse kuch Nahi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Dekh kar lagta hai ,Zindagi thahar gayi hai. So beautiful.",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Toh unfollow Karo na gandu bhakt... Ham sab kharidenge kyonki Indian brand nahi Hai abhi yak,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Choor sab jehl jaen gy beta tujh buht shooq hy post lagany ka tum ko ye mix deg buht delasa de rhi...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Madam... Tanch maal wale aisi baat na kare to hi behtar kyo.... M i right Mr.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+But singing is ban in mosque it's haram ....and you are haramzadi tooo😂😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+republic bharat ko iss par debate krke congress ko nanga karna chahiye,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kangana Ka Randi Rona Kabhi khatam Nahi hota. Film release k kareeb aai ki shuru.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Apne hi desh vich asi dar dar ke nahi rehna tuhade kuttiya toh , khalsa khalishtani hai ta asi khalishtani hai gye han , rok to tuc Sanu challenge hai protest jit ke java gye ghar wapis, asi har gye ta Punjabi kihne kehna Sanu, tikat Saab leader sade,",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ku chut me petrol lagade laude ka hinduism,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Tere abba ka jameen to china le gaya ya le hi lega, suna he Arif alvi aur purvez Khattak ko bhi corona ho gaya, 15 march ko to Chinese vaccine lagvayi thi, isliye kahte he bhikariyo ki muft ke maal par kum viswaas karo",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri Maa aur tere khandaan ki 70 saal ki achievement se phir bhi achchi he. Hindustan ka khoon choosn...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sunni jehadi soch kr bola kro Tum log ho terrorism krne waale shuru se Shiya mjhbi ahmd...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"nhi be lawde, sabki kismat teri tarah hoti... saale buddhe 10 baap ka aulaad..... teri maa ka bharosa...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hamid Mir Teri wife ke choot may pooray India Kay hindon Ka lora...Kisi kuti maa Kay bachay...PAK ka k...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Follow Nikhat YouTube channel ‘IINQUILAB’ an unbiased ground reporting,support independent news .",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Nothing nhi samaj payen gi uper level ki baat hai 😅,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Phir aa gaya hidja..sala kamina tu tension mat le tu yeh sab dhong kar le koi v teri flim nehi dkhegi,u...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri shakal pe to tere maa baap ka naam bhi nahin likha hai sulphate- jane kis baat ki sharm hai ki fake profile pi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Mazhab bhe badal dein ge imran ke chaatnay ke liye. Panchodon bas mazhab bhe tumhara. Saray gunnah maaf bhe tumharay. Par women getting k*lled for showing 1 strand of hair is a randi and ""iske ghalti thee islam ke khilaaf gaye slut"" Allah ghark kare tum sab ko im so fucking tired",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+RT : BollywoodNeedsRehab | When Deepika's name came we all were shocked. They make a larger-than-life image on screen they post...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Bachpan se chut**ya ho ya koi course kiya hai ka**we.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Jab wahi gaali tumko padti hai toh tum log Victim card lekar hunesha ka Randi Rona rote ho...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hrithik ne kiya thukraya yh to dayan ban gaye 🤪😝,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+tmhri maa ki chut hijdo tmhri. Teri maa ka bhosda fatega ab diwali pe . BoycottTanishq,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+kitchen wali chipkali really doesn't wanna see me happy mf ok if you live there keep hiding bahir kiya kerne aati ho sjdhsjd KUTTI,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+He should retire from IPL too. Gandu Kohli ho rha jab zaroorat hoti chalta nhi 😤😤😤,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+To chala ja Bangladesh itna hi dard ho raha to tujhe maderchod chutiya sala.. Ek hi ka randi rona rote raho.. Ye bus Bangladesh hai puri duniya me aisa hoga pr teri itni aukat nhi rahegi ki tu isko rok sakega.. Aj tumhara din hai kal hamara hoga,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bohot hi maal lag rahi ho mam. Love you 😘,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+So u do agree that National award is not based on performance but based on how Pro or against u are towards the govt in power. Thank u for reasoning/validating the National awards given to Bobdi that too for crappy performance like PUNGA. Jab gadha meherban toh gadhi pehalwan,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Rashami beautiful hai isliye uski pic lagayi hai shehnaaz ki shakal me hi manhoosiyat hai kya lagayenge,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bangal main pahla phase se hi Tera maal chhino party ka heart bitting badh gaya hai sir jai sri ram 💯,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Can someone please explain how come this is ""NOT OUT"" ? kaun sa maal phoonk ke umpiring ho rahi hai is series me ? INDvsENG thirdumpire softsignal worstumpiresever",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Bhaiyuu acha schi schi btao...abhi Kya kr re ho...Apni moti baby ko miss kr re ho hme pta h....Ek Kam kro Star Gold p Movie aari h apki gadhi ki...Daaka...so dekhlo.. Aur ye govt office Visa Office hi h naa😝😝 Mujhe btado kisi ko ni btaugi,😅",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri Ammi ko Bedroom main Dekta hu Roz 😍😍😍 Tere Ammi ko main Pyaar se Zee...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+shame on u sudhir bhai Aap jaise intelligent ko samaj mein ana chahihye ki arnab goswami ko pasan...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sun bey bhadwe ye lala apni Gand me palta ke daale or jaideep naam KE gandu ko bhi palta ke apni Gand me daale bhadwe,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Lund dhaari maa hai teri shayad. Asli profile banane ka dum nahi hai gaand me.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+apni maa kay boobs dekh press kar kya bhady kahrdy it teri...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Es Randi ki Bachi ko Kya pata hamara,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+TERI AMMA CHUD RAHI THI MADARCHOD JAB ANKIT SAXENA AUR RAHUL RAJPOOT KA MURDER HUA TERI M...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ye to tumhari purani adain he bhabi,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+You are Haramkhor chup Harami SSR tere traf se margaya,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+O Randi zaban sambhal k baat kar Apni zaban khol k apni maa ka pata na de,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Are bhosdi waalo RANDi rona chalu kro,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+YEH TU HI HAIN MEKO YAKEEN HORA AB 💀 SAALI KUTTI 🙂🔪,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Still Some Losers so called Journos r peddling the Depression theories for both. I mean come on, gimme a break !!! Kuch Naya Maal Lao 😆 Yeh Deepika sala basi maal kab tak bechenge🤷‍♀️🤦‍♀️ Interrogate Vaze 4 Sushant",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aja Randi ki tarah chudte he. Aaj to teri chut ko chod chod ke highway bana dunga b...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+TERI MAA KY PHUDAY PEY CHAR KY DHAMAL DALU KISI GASHTI MAA KY BACHY. RANDI NASAL KY PHATY HUVY CON...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ha kyuki jin logo ne likes nd comments kiya hai un logo ko aapke स्तन के उभारों को dekh kr राहत पाई है😜😜😍😍,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+teri to ab humlog band bajayenge leave Arnab..we are sufficient..baaki Arnab to jo kar...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Yup yupp yupp sweetheart happy birthday to meee❤️❤️😂 Kamini tera kutta bnaungi itni noni do dp n header bnane k liye😂😂❣️❣️ bht pyri lgi hasi hi ni rukti dekhne k bad,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Wahi kah raha na education ki kami hai gandu tere...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Phir tifl e Zardari aur us ki tawaifs ko resign kar daina chahaye Sindh sai . Resistance to yehi hoti hai na . Phir...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+mai bhi straight hi hu😭✋❤ waisa wala pyar nhi gadhi help,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sun be lund ke keede tel le apni gaand me laga k ulta lete rahe mai aa raha Pura PUBG hi tere gaand me bhar deta Kaam dhanda hai nai pura din bas followers k liye pubg ka randi rona karte rahe bas,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+What is this nonsense?? Jab Sab saaf hai to ye jagran news kya andha hai jo kuch bhi jhoot sach chhap dega or ham m...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu bhari h to tujhe sb bhari hi dikhega moti 😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Abe bhosad chodike teri maa se sawaal pooch madarchod ki nassal , tu khud ek baap ka nahi hai bhadve...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Beta konsa maal fukta he tu? Soja tu tere se naa ho payega. Tere jesi negative aur backward mindset wale log ke wajah se hi hum abhi developing nation he.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Aur uska badla unsab sey liya jiska is issue sey koi lena dena nai tha, Begunah Masoom logon ko maro aur upar sey masoom banney ka randi rona ro, Yeh bahaduri hai tumlogo ki.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Mrs Meldon apne shohar ke saath mar hi jaati kamini,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : modi virodh mein ye aadmi nanga bhi honay ke liye taiyyar ho gaya, ye baat dusri hai woh isne apna vaada nah...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"baaz aja moti gand, goes to uni at the age of 16 but still has the IQ of a sandwich",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Gadi dekhako ki gulaf Confuza gaue kaa Sakal to piche hi chut gayi,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Bc aise chinal chut ke politicians ko log support karte hai aise bhadve politician's ko to parliame...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+People think I am a cutu until they meet my mom. Then my thunder vanishes. HEAR ME OUT I WOULD HAVE MARRIED HER IF I WAS THERE TOO DAD GOT A JACKPOTT. Also she follows me here for now xD Kya sundari hai meri maa though oooof.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aap aapna gyan aapni pass rakhe yaha koi chuthiya nahi he aapke jesa,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Bencho Abram ka toilet cleaner ka duty bhi nahi milega tujhe teri MKB. BTW iski Maa 💦 Iski Bahn 💦💦💦,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Har mudde pe tum karte ho OperationDanga Ho gaya hai tu ab Nanga Koi bhi sawal ho Bas tera hi bawal ho Nasamajh...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sali congress kya there bap ki hai? Ex cm virbhader ko blackmail Karke Shimla mein Jameen maar beithi ? Virbadher sala hai hi Khandani Fuddu.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"No takers. Khel.khatam and ab republic fakr trp, news, sab...exposed nanga hogaya.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka bh**da itni hi achhi lag rahi h na apni maa ko hindu k saath pregnant dikha na .....lodu...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : Kal republic ne jo HathrasHorror ko expose kia congress ko, uske baad Maha govt ko nanga naanch to karna hi tha! WeSuppo...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abe halala ki paidaish gadhe swami ka tatti khane wale tu aur tera dusra baap dwami dono rahul pappu ka muut piyo aur yaha aake hugte raho dono chutiye ho tum dono ko samajh nahi aaega jao dono randi rona karte raho chudiya todo halalaiyo🤣🤣😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chutiye virodh kiye the shayd teri aakh pe patti thi tu shayd kisi muslim ki upaj sha...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ko to roj modi or takluu yogii petaa hai 😂 Mujhee ptaa haa o...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Sahi baat , 2 ghante mein hi india today nanga ho gaya",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Another Visual from India. Person name Ajay pandit (Resident of purana ganv gadhi mendu near khajori) can be seen beating brutally a poor muslim labour and forcing him to chant Hindustan zindabad Pakistan murdabad (near khajori),Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Wo pata chal rha hai bhikariyo ke Randi khane mai rhta hai tu.😂😂 Aur bc pocket mai 100 rupee hai mtlb tu ammer nhi hai ja pahle us nalli mai jaha tu paida hua tha.😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri itni mchudgae ki baukhla ke ab mere dialogue use Kar Raha ha gobi ke tatte Teri m...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+abe madarchod madarsa ka aulad teri maa kic hoot me kutte...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+maine bhi dekhi sadak2.. bc dimag ki maa behen ek kar di.. aab maheshbhatt should be retired like sub...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+In politicians Ka to jitna ho ske utni gand Marni chahiye sbh ke chor hai chahe fir vo Kisi vi party Ka ho phle Sali congres kha gyi abh je loda Modi to 6 Saal Mai hi congres jitna kha gya politicians ki gand vi Bina oil ke suke se Marni chahiye 😡😡😡,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Coronavirus is the only ""Chinese maal"" that lasted for more than a month 🙃",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+ara is ka tu randi ronay hi ni khtm hoty,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Madarchod kutte tu nanga hi rehta ha kaya tera baap bhi jab pm tha vo pedal jata tha kahin bhi haramkh...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka brosda b0SDI wale chacha Gaan fatt gyi teri 75 vote me maa khuda gya apni,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tapak kuttiya ki bachi Tere phudday main abhi maira Lun Nahi Wagga,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Me: teri ma Randi Liberal: aisa mat bol vro, she is independent woman Me: Tata anti hindu hai Liberal: 😭😭😭😭 Tata ko...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bilkul bhi aam ni hai. Teri Maa ka khas yaar bhi hai Maulana Diesel,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Noone Whole Twitter Fam ""WHEN YOU SEE A CHIPKALI"" 😭🥺😂😂😂😭",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+repeat after me Dr.Deepika Drugs nasha hai .. repeat after me Dr.Deepika Drugs buri chee...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+He is having Susar Ka maal Michelle's enjoying chairmanship by sidelining his brother in law the real owner of Michelle's. Very smartly played with the help of Jugno Mohsin who also were played by him,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ask Moti ji for jobs you Moron.. he never delivered on his 2 crore jobs promise.. or go fry pakodas/Bhujjiya.,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Bey gandu English hume bhi aati hai samjha. Jyada mat bol.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Nathu naali ka keeda thha jo 30 saal tak apni maa ka dudhoo peeta raha.. bilkul teri tarah. 😂🤣😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Analizing Rhea Mahesh Bhatt viral Watsap chats 😁 Part 2. Just for fun. 🙈 ArrestRhea ArrestRheaChakraborty RheaChak...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+ye kaunsa ghonchu hai..4k follower pe iss gandu ko blue tick kaise mil gayi.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Acharya pracharya laudacharya pujari pandit guruji swami saadhu in sbki paidaish maulvi ki bt kr ra🤣🤣...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+😂😂😂😂😂 OMG this was so unexpected. Jab useless gclan kartik se chipkali ke baare mein puchte the tab usne kaha ke he doesn’t care what people think Lekin baat jab sirat ke aaye tab he agreed. She has to be Naira,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hanubrat Tera jawab nahin kab de kahan de hisaab nahin kyonki pahla phase se hi Tera maal chhino party ka heart bitting badh gaya hai sir jai sri ram 💯,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ab Kuch Nhi Ho Sakta..Arnab Ne Nanga Kr diya Tum Logo Ko.. Shame On You Guys...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhench*d khud e maar k Khud e randi rona daldo TimergaraMassacre,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Last 18 yrs MCD rules by BJP an MCD is too corrupt department and the employee are not getting salary.sab gol maal hai.and the employee are also working on contract bases last 25 yrs.hai koi answer,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hmmmm baby lekin apne dosto ki gadhi safed malai to apko tasty lagti ha na😂isliye use tum hi Chatkar saf kiya karo dophar me mai apni thighs se tumhe lick kraungi,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Apni maa ki chut me dekh jake kya pata tujhe gorila mil jaye madarchod be...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aisa nahi ab to tuhmara raaj hai... Bas mujhe Muslim galls achha lagata hai... Aur ye bahut hi khubsurat hai tuhmare jaise...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+and you sis/bro near you *puri chudail dikh rhi hai*...😂🤣,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Meri maa teri maa jese 100 logo ko nhi deti jo esse puchne...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+क्यूं तेरी माँ को chod कर उसकी chut की धज्जियाँ उड़ा दी क्या तो अपनी बहन chudwa शाहीन बाग के randi के बच्चे,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Bsdk , kaun hai tu.. border pe jata hai kya ga..du Akrman hone wale hai.... Khud ko importance de raha chut..ya. Thurky..",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu sudhregi nehi 😒bula liya ushko finally ..jindegi bhar tu kamini hi rahegi 🤦‍♀️😏katti ..,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+-Wakilin raya kasa -Sarkin Gandu -Makama Karami As seen on people status on watsapp,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RANDI KA BACHAY HAME NAHI HOTA CORONA,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Par teri maa ka to gufa h jisme kitne saanp ghus chuke h na?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sach hai ..Aur kitni khubsurat hoti thi gane,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Ammi ki chut amir bhan ke lode ki sala gandu,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Tere maa di fudi, bhen de lode , tere maa de lum, bhen de lode kisano ko aantaki bol rhe,...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+कोई भी गलतफहमी हो..We don't care.. हमको अब कोई गलतफहमी नहीं रही। पूरा Bollywood Mafia एक था एक ही है। अब इनको दिखा...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chouhan privar ki auratae nangi ghum rahi hai dargah ke bagiche me ... 22 sal ki ladkiya dalali kar ra...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Barbadi ka name bhi mahatma gadhi hi hye,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+vehicle no. Hr873200 killed a dog by driving car on it.cuplrit is owner of moti Mahal sector 16 a faridabad see link of media please,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Ek to shadi nahi ho rahi hai, aur jinki ho rahi hai wo bhi itni khubsurat cheez ko Nikkah likh rahe eww, sounds like that racist N word smh 😂 Bahot museebat hai smh",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Ab koi chor chori karne aiyega kissi mohalle to ye thodi dekhega ki koun hindu h or koun muslim hai usse jaha saman milega wahi se le bhagega or tu Pakistan or Bangladesh ka Randi rona ro raha or udhar tmahare papa vaccine de rahe h ja ke papa se puche yaha gyan na do 😃🤣😃,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Tuj jaise mufat khor hi govt job dhoondega. Mufat ka maal khane aadat jo lag gayi hai na tujhe. Private sector mein nikammon ko lete nahi...phir job bhikari kahan jayenge. Pappu jobless aur unke chamche bhi jobless. Sabko free wali naukri chahiye.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Inko Yemen se lekar aaye,Syria se utha k lekar aaye Aur ye jakar Shahi Bhag me baith gaye Delhi me riots kiye Com hi kamini hai",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aee Gandu B D Kaisa hai be bhadwe 😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Waah nange ko dekh rahe the par sharam nahi aaye....kyu nanga pan pasand hai isleye beta.....sab bahar aayega.....😎,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abe chodu kbr nanga aaya tha or nanga hi gya tum bhi vaise hi jaoge ji l apni jindgi,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Maza aagaya; sab TV news chaannels ko nanga dekte hue.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Khubsurat Lamhy Mir Hassan mir bhai or Mohammad bhai k sath ❤🌹 Kazmibro... via,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Matlab aa gaya na Aukaad pe, Leftist Librandu 🤣🤣 Congress Chatu 👅 Chodo bhai, abb tumhare sath kya di...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+So does the all in Congress. Maal khatam mohabbat khatam,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+are sala ye nasl hi dogli hai sali jo sirf talwe chat kr badi huyi hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chalo pyare bacho m sone lagi Uthu gi to 1k hone chahiye followers ok?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hlala ki olad. Sale jihadi yahi sach he chutiyape se hari padi he t...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"It's a pure jealousy, nothing else..Aap to aise baat kar rahe hai jaise ke Pakistan ka koi secret India ko share kar diya😁 it's a business at the end..Jo maal bikega, vo hi bechenge na...🤣",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Unki ek hi galti thi ke wo uske sath live in relationship me the...kisiko itna haq de dena bhi na...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+sedhi baat hai bhai log parha maine bi kuch nahi hai lekin yeh randi ronay naho ro raha mein,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+RT : Jo Rudaali Chuze Boycott Boycott Ka Nanga Naach Krhe Hain !! Wohi Raat Se Pehle Hii Apni Chuzon Waali Aakhein TV Pe Gad...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka puda ma Bomb laga k oud doga tum loge ki maa bi kanjari aur tere...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+India ki chhod india ke bahar na RSS hai nahi Deepak Chaurasia aur nahi Arnab fir bhi tum katvo ki vajah se hii har jagah randi Rona hai bsdiwalo,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Wo kitna dare huye kaise kaise kanoon larahe Jo bewakuf hai nhi samjhte ki sach ko kitna bhi dabau wo dabta nhi h,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ye dekh bhen k lund map ko saari rivers kashmir se porkistan me jaati ha india me ek...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Sabse pahle Saint Rampal ki maa ka bhosada,isse bda pakhandi maine nhi dekha ye mother chod hindu's ko tod kar christian aur muslim bna raha hai.. RealityOfJesusChrist",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Fake govt. Fake vaccines. These govt.s will not allow global best vaccines. Vaccinate deliberate slow and kill us with dirty rotten atamnirbhar criminology. Saala Huawei abhee bhee maal bech raha hai and these sanghi nagpuri criminals still imposing useless donkey theories on us,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Yahi wajah hai mne chod di fanwar. Fanwar se apne Maa Bahen ki gaaliyan suni parti hai aur stars ac room bet kar maze kar rhe hote hai... Bus thoda control karo khud ko ye fanwar ki aadat chali jayegi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Vikas k ek sahbd nahi bas bekar k idhar udhar k baatein .. Haan bhai Chinmayanand,Sengar apke party k hai hi nahi, unpe balatkar aor hathya k koi arop hai nahi?",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Nawaz Sharif ky Baap ka maal hai jo wo Media ko Dy raha hai? Towels ny abhi isky Benefits batany start nhi kiye and also that like how it's diffrent from PMLN? Khan inko waha waha zaleel kery ga, jiska inko idea nhi, but yeah happily hogy",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ek Tera Baap or doosra Teri Maa ka Khssam ...I Hope you understand if not Ask ur Mom k ye Domo Kay...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhosdike shakal dekh apni gau mutr kya terpe to khajli kuttiya bhi na muute lawde ke baal।,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Rahul kanwal aaj nanga hoke road per nachega 😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sadak 2 kyu banaya?? Kisne di ye Idea?? 🤦‍♂🤦‍♂ Umar ho gyi ab..filme banan chhod do..my humble advice...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chal be bhadwe sanghi.. teri maa ki choot me ghode la lund. zindagi bhar apni maa...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Halala ki najayaj aulad......sali Hindu hokar bhi hinduo ki astha ka khyal Nahi rakhenge chand vote ke liye.....khuch to sharam krlo.....Hath jod kr vinati hi kr skte h abhi...kyu ki 2 Mai Didi Gai....,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa be eni hukmran me shamil ha. Or es ka matlab Tu Kameenay ki olad Right??,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chup kar kutta ka bacha kargil may teri maa ka yar na Pakistan Forces ka saath ghadari ke the,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : Yeah Lord Ganesh will also listen to my Prayers for Sushant Singh Rajput🙏🙄 - Punish Evils ""KARAN JOHAR MAH...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Mard bus ameer ya gareeb hota hai aese hi jese aurat khubsurat ya badsurat hoti hai,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Oye randi ki bachi bagair kuch dekh ke ilzam laga rahi ho..hamray pas igfc ki video pari ha jis me os ne ye bat south wazirstan swtd wana ke malikan se kahi ty ke jo blast hwa ha ap logo ne mulzimo ko abi tak q nai pakra...to ab tum mujay ye batao ke wo govt ha ya awam ???,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"AAR Member Note: Congrats to Randi Rashkover on the publication of ""Nature and Norm: Judaism, Christianity, and the Theopolitical Problem""!",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Morning breakfast k jagah maal phuk liya kya 😂 ya fir dimag hi nhi ha.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"After sandeep singh call records CBI must have to arrest Sandeep Singh, isse pehle ke wo kahi gayab ho jaaye.....",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi ki bachi papa ko mention karnay se darti ha 😁🤣🤣,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Left with no point do tweeting this now?? Mdrsa lwdey... Teri maa ka hllala krnrywaale...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+😆😆😆 Suspension mai hai gandu hacker ki gand dhang se padd teri aukaat dikh gyi reporter hacker,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : Fake feminists, unke dalle or uske pure family ko raste mein nanga nahi Utari toh Main bhi ek baap Ki Beti nahi..,!!!!",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa aur behen dono randi hai.....kaale gangbang kar randi ki ulti ki aulaad chut maarike,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Apki chalo baat sun li ho gi pic ni li .... hamary tou baat tak nhi sunta💔😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : Bhosdiwala hai kya sale. Kal ko google teri Maa ka photo kisi aur ke sath lga dega tb bhi yhi bolega ,, Itna believe k...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+HEATED TEMPLATES...;) ANYWAY BOYCOTT BOLLYWOOD DRUGGIES INSANE GUTTERBRAINS DUMP PITS SARE OOLTE KAAM...☣🐗🚽 PHOOKTE RAHO..MAAL!!!,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Acha is space ka randi rona chal rha tha,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Abe behen ke lode Teri maa ki chut Tera maa ki chut me Arnab ka loda Jata hai kya Roz dallali ki bhi h...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Mera b dil bagh bagh hoo raa ha Teri Maa ko lagataar chood chood k Lalik Maa ka akhree Lora 🤣🤣🤣🤣🤣🤣🤣🤣,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+kya hua suna h TRP k khel m aajtak nanga ho gaya h... Fine dena pad raha h broadcasting ag...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Gadhi ki support gadhe hi kar sakte hain..,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kutto kai sath jo itni Narmi barat rahi hai yai zaalim aurat.. tumko issai bhi khubsurat tareekai sai paalti hai issai bhi zyada aur Zulm kerkai..,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Usse ghatiya aurat maine apni life me nahi Dekhi.... Dalli chaatne wali ko koi andhbhakt chamcha hi beautiful bol skta h ... Bjp wale har mahine salary ghar pahucha dete h na to chaatna to padhega hi...aathoo... Aisi aurat na hi hi to zada acha h,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka halala maine hi toh kiya tha😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"M○D! annoucing like Nehru as if Apne ""Baap Ka Maal Haina""",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Paani tumhari be***n ne nikala Ghar mein hi andar ka maal andar be sharmo,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Muskurana har ladke ki adaa hai Jo usse pyar samjhi vo gadhi hai --,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+gaand tu mara mc bc hgne tu aaya smjha wo student hai boli to tu decide krega ki student bolega ki...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Lodu tu apna time dekh le gaand ke andhe , jise bolne ka dhang nahi wo hamara Tiranga laga...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Jis ki tareef har mard kare wo aurat kabhi khubsurat nahi ho sakti.💫💯,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Inside India. Saree utha k chut chatne me jo maza hai wo western nhi deti,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hum tou jaayen gay ghar waalo parr. Teray ghar waalo ko pata chalay k tou kia randi rona krrhe hai,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Teri maa ka yaar he wahan pr seeta kuti ki ulaad,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi ghashti aj to Pakistan k awam taklif mai hai mingai hai ye sab tere us kutte bap ki barkath hai kabi 1din porane kapre ya chapal Dale hai to itna gharib awam ki fikar hai ghashti kahi ki,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Achi sawari acha khula ghar hona sadgi py koi asar andaaz nahi hota .pasa halaal ho .wasy MTJ myry tailor Ka b tag hy wait m confarm kiya pata us ny li ho 😂😂 maal us k pas b bht or hajj umray wo b bht karta hy.or han speach sy phly ap b confarm kar lain molvi ki hi hy,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Me to Sirf Gufa me hi dhiyan rakhata hun teri maa behano ki Gufa ka Ghar ka muje nahi pata Teri m...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : 😂😂😂 Teri maa ke passs ka chal teri aukat itni hai ya gutter fakenaas ke pass...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Who all were / are using digilocker? Gaya maal.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Hi, here is your unroll: Bhojpuri song ""Miyaan toli waali maal superhit lage re"" (Muslim... Talk to you soon. 🤖",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ambani teri maaa ki chut bhosdike randi bhikhari ka awlad jio ka owner madarchodh gandu Jab me aacha internet dene...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+😆😂🤣 Abhi vesy 1 chipkali bs mery kch pass hi beethi hy👀,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ye randi da putar ha sala fazol ma apni hasiyat barhana chahta ha khota khel k niazi ki chat chat kr,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aur mxxd 2nd 2nd highest footfalls teri maa ka movie ka hai 😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Fill the above poll to show then their place sadak2 AliaBhatt SanjayDutt MaheshBhatt poojabhatt...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Apne Hyderabad jake owasi se bol den Teri maa ka rashoda 😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Baba itne 2 andhbhakt hai hi na. Kasaul ka maal bahute hi badiya hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa bhi yahi bol rahi thi mujhe. Ja ke check kar le apni maa ka jhopda dekh kya...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sahi batiye h teri Maa unta state ka admi thumri Maa ko ghusaya h tavi tum andh Bhakt ko paida kiya hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri Maa Ka NAAM. Nahi Pocha Main Ne Bhadway Modichood 😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+A Chacha.... Bhosdi vaale Chacha. Teri maa ka bhosda. Peace rakho Varna RiP ho javoge bsdk Chutiya F. A.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Attention seekers for a reason😂😂😂 Don't worry its 100times better than you're bullywood movies And you're braindead gandu😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aagaya Hijra phir bakwas karne beta jahan tha wahi raho tum logo ki wishes ki zarorat nahi hy kyun jis...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Nepo kids are going to be on sadak after sadak 2 failure....$#€ less sadak2 AliaBhatt SanjayDutt...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Corona teri maa ka yaar hai kya jo tujhe pakad leta ager r...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Itne din se anchoring kr raha hai teri aukat hai tum poochta hai bharat show ki barbari kro, gaddar c...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+School college k to saathi mile ni inke..is ladai ko b ni milenge..sb shaheed ho gye honge..or ye ladai inhone hi jitaai hogi.. Kaunsa maal phoonkta ye chor..,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+randi mamta teru maa chud jayi mamtabenergy jai shree ram !,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Lanti insan, behgerato k begherat , BHAGODAY, ghaday , gutter jese insan chup kr tu.. Salay pakistan ko tm logo ne kya apne baap ka maal smjha hua tha??? Jo aaey isko kha k chala jaey.. Zaleel insan ALLAH tmhe marte dum tk ese hi zaleel O khuwar rkhega INSHAALLAH..",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Nora bhagoora to chup hi rehta zardari soochta is pe maal kaise bane ga aour imran khan janag to nahi kar sakta magar india ki aisi tedium karta rahe ga aour kar raha hai waise aise lul Sawai ka khayal aap ko khud aaya ya dala gaya hai. Sawal,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Yeh RSS wale desh duniya ko kya sandesh dena chahte hai? Kya yeh hi RAMRAJ hai? Kya... Inko kisi aurat ne janam diya yah koi GADHI?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Rishabh pant be like :- purso tak sali dm main "" baby you are greatest player ever"" bol rii thi 😂",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abe gandu ki aulaad kutte tuje kya laga 100 crore rs leke apna jihaad pura kroge 🤣🤣🤣 pakde gye sab ke sab,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Lol! Love how Mr Pai is desperately trying to defend E Sreedharan. This man happens to be a former Infosys director funds Intl. Fact-Checking Network kaa rejected maal- OpIndia. Don't worry Sir, E Sreedhan will soon start working after May 2, but only as a Kochi Metro employee.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Suna kisi Randi de bachyy apni Maa da oo ontari aurat,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Han jo flower shaped hy wo amrati hy, jo thori moti hy wo grato hai",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Thi kya Kamini thairti hi nai 1 sec me champat ho jaati 🙀😭👉👈,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Kutty ki ulad nawaz ka nawaz ka land chose nawaz ki randi ulad nawaz ne pakistan ko sell kar da randi ager imran nhi hota pakistan gay,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sale teri maa ki Muslim ka padsi randi ka baccha jo humri dharm...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+han tujhe tw China ka is liye bhi pata hoga na k wo teri zameen pe akar teri hi maa behen...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Kuttiya tu to bjp sarkar ke 5 sal ke shasan ke bad bhi galtiya congress ki hi nikal ti hai kahi tum ko lagta nahi hai na tumahra peda hone me bhi congress ka hath ho yecha,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhikari k chode aukad v hY kharidne ki Tu beta 5 rs ka parle g le Teri Maa ko Modi g ka lene bol,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Lekin rahe ge fir v chuthiya hi..azadi me koi jogdaan in lvdo ka..lvde ki shaan ..😂😂🖕🖕,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+अगर कोई लड़की रात को अकेली बस स्टॉप पे खड़ी है तो Randi hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kokila Ben ki sadi chut...tu kis zamane me ji rahi hai be...ghatiya soch...h...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ab gali k 50 number likhay hain tou aisa hi hona ha na😂 Wesay choti gali deti hn gadhi tk😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"I have done the same thing because ""someone"" moti ated me as well",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chinese maal. It will perform same as Chinese covid vaccine resulted on kathputli katora khan🤪🤪🤪,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+GOBAR AUR MOOTH PEENE WALE LUND BHAKTH... KAASH TERI MAA NE TUJHE DOODH PILAYA HOOTA N...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Gandu teri aik bhi tweet asi nhi jis me gali na ho unko to choro tmhe kya hwa,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri behen ko bhej na.....kya rate hai ek rat ka.....maa mat chuda....tweeter pe....samjha m...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kutte bhokte hai Hathi chalta rehta hai.. Life ke liye ye fanda bhi acha hai. Beautiful lines Sir,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Haha besharam log ho aap log. For money and power aap log nange ho jate ho. Apne hi biradar ke aga...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abey randi ke bache kahi aur jaake apni gaand mara madarchod mere bhai ke samne meetha ban jaata,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Tabhi to nanga naach kar raha hai...porn hub bana diya usne bb ko...badnaam hue to kya hu...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Behad khubsurat.. Baar baar padte jao.. ❤,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Tere baap ka commentary box hain ya teri maa ke mayake se dehej me aya hain bsdk Dhoni is...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tera baap bhosdi ka Teri maa bhosdi ki,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu khud mana hy 200rs mai apni grand chudwati hy apni hawas ko pura krne ke liye.. Teri maa aur ter...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Saaali kuttiyaa aaja mai krta hu tere chu*t ki aag nikalta hu ran*di aali madharchoo**d,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhai krishna Abhishek ko DM kar wo bta dega,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+पैसे के लिए देश में आग लगा देंगे फिर ये randi रोना,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Last 30yrs se BJP ki sarkar Gujarat mei he fir bhi ginake dekh lo kitane Gaandu bhai subah mei Gujarat se Borivali station pe utarte he . Sale chuthiya [ Yogi ji aapko Chuthiya shabd se koi problem nahi he. Aap yogi hoke istemal karte he .] BJP develpoment ki baat karte he.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ya srf filmy banany my tez hain bs baqi kch ni filmy bhi wo jo nepotism sy bhari pari hain,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+You are chubby 😑 aise hi bolde bc ki moti hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sabhi pakistani shia bhaiyon se kehna chahta hu kab tak ese hi dushman ko apne uppar hawi krte rhoge apni jaan maal ki hifazat ke liye hatiyar uthao 🙏 Shiagenocide,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Let the case begin, Arnab sabko nanga kar dega... Press freedo...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Ye jo green pitch ka randi rona ro rhe hai na, humare bhi pacers inki nani yaad dila denge😄 Jab Bumrah, Shami, Umesh, Ishant, Siraj, Hardik jab ball ko swing krayenge na toh unki gaand phat jaayegi😆",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+teri maa ka bh....da agar tune dobara sidnaz kiya toh sidharth ko koi intrest nahi sidnaaz me,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+O bhai mari or apni baat karin on reality base not ap k khan ki taqriran ki trahan baat karni hy to thek Modi ka yar kon Yahodion ka yar kon Foj ki randi kon jis ny khan ko shakih rashid jasy ko bhi wazir bana na para Sahi kahon is time pti mn 99.9% chor hain Atta chani choor,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hum apni mehnat se paisa kamana jante Sun re musselman katue roz logo k...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+jisdin is gandu ko team me nahi lunga usi din ye 50 marega + 2wickets aur sabne captain bhi banaya hoga.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi rona karega lekin kabhi desh chor ke nhi jayega....Aamir Khan bhi bola tha ki desh chor dunga saala abhi tak gaya nhi.... Yahi dukh tumlog Rinku Sharma Nikita tomar akhil yadav ke time kahi nhi dikhate ho...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Isliye pehle hi sara maal retailers pe dump ho rha hai...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi ka word bhi use kr diya... 🤪,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi ko randi na kahain to kya kahain,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sanjay singh teri ammi ki chut sale harami tu nali me pada hua suar hai ur kameene Teri okat nhi h...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Story mein interest nahi hai toh reply karke zaroori apni amma ch*da raha hai 😰 Chuchiya Vichood 🦴,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+This left leader in Kerala is saying “ Rahul Gandhi only goes to girl schools and girl should not go near a unmarried man” and the old men on the dais burst in laughter. Shameless men who don’t even spare young school girl,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+republic fights back Republic's Goswami sir we are with you....... my favourite Arnab Goswami Inn gadaron ko nanga...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"yeah burrihya bahot bak bak krti hy Pakistan aur PakArmy k khilaaf, ab dum dbaa kr bhaag jaay gi kuttiya. Yeh Hussain Haqqani ki rkhailen srf 🇵🇰 pr bhonknay k he to paisay leti han RAW aur CIA se, mn column likhne ki jghah yun he to nhi milti? 🖐️🖕",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Saare Sharm hath gaye poora nanga ho gaye padhe likhe log, Sathya se koi vaasta nahi poora dimagh laga jhoot ko fai...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sali maine too check hi nhi kiya 1follower fake account banake gand mara rahi bhag bc😑,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Don't u have got any work to do rather than spreading hate and lie . Tumhare jaise log din raat chutiyape krte hai or berojgari ka randi rona lagate hai 😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"So first it’s “you don’t have to show vaccination when you travel” and now we’re back tracking to “oh well just not the countries I travel to” 🤣🤣🤣 you don’t have to get the vaccine, but other countries also don’t have to let you in 🤷🏼‍♀️",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Jisko koi kaam krne ka man nhi hota wo gareeb nhi bana firta hai jabki gareeb apne ko kabhi gareeb nhi bolte sakal dekh ke to lg raha free ka maal khane wali party se ho kaaju ki roti Tum hi khilane gyi thi kya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhai dene wala b khud ki family hi thi . Ghar ka maal tha unke Liy to sabko de dete the . Abi to Soniya aunty and Rahul baba ko b milega agr Congress satta m aa gai to,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tumse dil ka chain hai Tumhi se hai Qaraar Tum na roothna ke rooth Jaayegi bahaar. Awesomely beautiful waltz!!!❤,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Mazak kar raha tha gandu ffs. Why is everyone getting so pressed at me today?😭,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Jadd Bengal ch dastaar lah k kuttiya si udo thode legal rights aa gaye si samay sab da ek jeha nai rehnda hunkaar jutti de thalle aa Jana jaldi hi Besharam kise tha de,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu kiski uald hai randi ki bhotni ke,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Bjp has best, tadipaar, feku, one who is overtly obsessed with rahul Gandhi and one Fanta bottle goes around other states promising he will turn it into UP. Ok. Then.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Rapist men are Trash Men who call women whore/Randi are Trash Men who kill/support killing woman in name of honor are Trash Men against women equal rights are Trash Men who do not recognize marital rape as rape are Trash Men who blame women for women’s suffering are Trash Trash!,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Everything Moti did was right in the eyes of news Channels and those who were against the modi government were under pressure. काले_क़ानून_वापिस_लो,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Iske pass to iska saaman bhi kata hua milega, maal ka to phir kya hi kehna.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Meri girlfriend kaa naam farhana he school se chhut kar shidha mere paas chudvane aati he usne bataya ki mera saga bhai aarif bhi muje chodta he tum madar chod kitni jahilo ki kom he apni maa bahen ko to chhodo 😆😅🤣😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+news article ko plant bata raha hai ajeeb type ki najaiz olad hai too tere log tujhe choo...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Abe chutmari ke, idhar hoshiyaari chodne ke badle pehle kaagaz dund le. Agar mile nai na to bhenchood bhosda aur gand sab marenge randi ki aulad. Tere najayaz baap Ajaz ki maar rhe hai na vese he",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ki chut kya fake saale kaha fake teri maa ka bhosda,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ki chodo randi ka aulad... Madharchod gaand maarwa k mann ni bhara j...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kyu teri maa ka bhosda udaya tha in logo ne😂😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Muft ka maal the deposit interests.. thoda kam kiya as the real interest rates are low n inflation is all time lows... If u don't have any knowledge of finance n economics, don't uttter nonsense shit",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"To fir Delhi riots (delhi dangey) ke liye kyoon rotey ho, tum ne to bambo ghusaya tha to fir muslim pe attack muslim ko maara kyoon randi roona krte ho.... Jab pata hai 100 crore 20 crore ki maachod ne ke layak hai to fir twitter pe itna kyoon randi roona krte ho.....",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sali kayo mamaya may pa giveaway kami ni ng 2 TREASURE CHAPTER 3 UNSEALED and GCASH PRIZES. These items are in transit to PH already and on hand na siya by the end of April.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"On the bill, instead of ""Bill due"", write either ""Maal kidhar hai?"" Or ""Paisa laya?"". To all those people who leave without saying, ""Theek hai bhai ab main chalta hu"", send a text message saying, ""Tu jaa yaha se, yeh scheme tere liye hai hi nahi"" on their Samsoong ka number.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+ye feminist type- mere ko aurat ho ke bol diya.. drama chlega...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : bhosdi wali हरामजादी teri maa ka bhosda teri. Teri maa ki chut mai lawda dalunga Bhosari wali maa chud jaygi teri...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Bebu, Kullu, Golu, Gande Bacche, Baby, Moti, Gadhi, Darling, Sweetheart... These sweet names that they gave eachother are OnlySidNaazFandomKnows",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"my brother called me moti and I instantly replied with ""tere baap ka khati hoon"" without even realizing papa was sitting beside me (ok these memes are gonna get me killed one day)",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ya dakh jao shia ka ap randi rona kr ray hay an kay kam,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bisi mera hi maal milta h tujhe line maarne ko😤😡😠 aur koi choose kar le Niddhie nd Aathu ke alava🤧🤧,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kyu arnab ne teri maa ka ya bahan ka rape kiya he,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ki chut lauda ka baal madrchod teri maa ka lauda,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka halala kitni baar aur kisne kisne kiya h Sach Sach batana dekh sharam mat krna,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Exactly...... 1st it was like 500 cmnts to max 2K comments when she was inside the house. But after eviction itne cmnts 😂😂😂 Like pehle kar leti woh gadhi toh BB me toh jyada tikati na😂😛 Bahar aane ke baad akal aayi jab gaaliya padne lagi....,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Baar-baar bolke khud hi reply maar rhe ho. Aur iss kamini ki acting hi konsi achi hai. Haa tumhe aachi lagti hai to vo tumhara ghatiya taste hai bilkul vaise hi jaise kuch logon ko Asuddin Ovaisi pasand aa jata hai. 😂😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Oye bhootni ki , teri maa-behan-beti ka surname bhi ""bomb"" hai kya, jaroor hai.... ShameOnUAkshayKumar",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ki chuxxt ka pani maire loudxxxxxe par aaj bhi laga hai bol piyega😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+That's why they are silent Arnab Sir. Check this. They can support terrorist but not a pure soul like Sushant. Sad...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Meri hny wali sas apni beti ko kehti ho gii "" kamini susral ja ky kiya kary gi"" aunti ap is ko bhej do ma is ko kuch karny hi ni dun gaw🥺🥺❤️❤️",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sahi keh rayo Khan Loray Qusoor Teri Gashti Maa ka ha Jiss ka Phudda merwa merwa k Full KH...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+😂😂😂😂 itna kalap Raha ha jitna Teri MAA bhi chutd hilate time kalpi nahi hogi koi nii ha...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+ye news nhi dikhaoge kya.. Agar ha ke liye koi news hoti to Ye log apna nanga nach...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abey gadhi aankheinh ya button😂😂 Atleast kuch toh logical bol. Shakal h nhi akal bhi Nhi h kya. Hence proved you’re Aloo fan😂😂 Troll kya hoti h that Aloo knows very well😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Lol paratha's... Sikha com upper se nhi tapki ...tumhi hinduo ne randi rona kiya tha guru ji ke agey ki tumko Mughals se bachane ke liye ek alag army or community ke jarurat hai ....apni pehli santan , first child tumhi hinduo ne d thi sikh religion banane ke liye and read below:",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Report maaro is Mona tonabki I'd bhi ho jayrgi suspended sali khud chaye khud ko dekhkar hi Durr jati hogi mirror mei.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"(Gdp growth rate, students' lives, borders tensions, covid 19, imprisonment of activists and protestors) Ssr...",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Arnab Ne sare dalal gang ko nanga kr diya Fir mai naam kis channel ka ha Ye to btate bhai....,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Batlu jee khuda k vaasta hum bachoo k Armaan p 4ka 6ka n lagao,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Another thing Sir.. What happened to you these days.. vo ""TANCH MAAL"" Vale statements nahi aa rahe aapki taraf se aajkal..",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Apsubd Jo Aurat Jo k Teri maa bhi hai. Aur bahan bhi hain uske li...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Hindu ke Devi devtao ko koi gali de Sakta hai aur jab prophet ka sach bola to aag lag gyi . Ye seria Pakistan nhi hai . Aur tum Jaisi Randi ko ham Hindu samjhte hi nhi Tum hybrid ho varn shankar,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sari bakwas chod li tujh jese lund k toppe n Par abhi bhi tera muh m lawda hi ghu...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Or desh ki police ne ...murkh gulamo ke bhagvaan ko hi nanga Kar Diya🤔😆😂😂😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu peda ho gaya is me teri maa ko kya fayda hai ? Tu unhi me se hai jo sadi karne ke...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+🤣🤣🤣🤣😋🤪😋😋🤣😋🤣😋🤣 black day for democracy my foot dimag hai gadhi kahi ki democracy samajh me aata hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+abe gandu tujhe kaise khila rahe hai csk mai ... dhoni and u making money by wrong way ... u are not...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ladkiya : Jab kabhi sad song story me lagati hai Log : Kya hua madam? Ladke : Jab kabhi sad song story me lagate hai Log : Iska to randi rona roz ka hai.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Yeh apni behen ki kimat bata raha he yeh teri maa ka rate,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Rip self Respect Aj mene apni Mama se narazgi Ka izhaar krty hue kaha k mama AJ mein Khana nai khau gi....mama repl...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Na tum bhot jyada choti ho Na tum bhot jyada moti ho ( bhot kam ho) Sundar tum ho hi kafi shakal se dil ka pta nhi PS: Aur appreciation chaiye ya ho gya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Belongings of US and NATO soldiers fighting in Afghanistan on sale at a shop in Lahore, Pakistan in the name of Mann o Salwa or Maal e Ghaneemat (Catch of infedils during a fight with Muslims) Details in the link 👇👇👇",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Shame of nation When PM Us nymphomaniac HM Is stalker CM Is rape promotor How can one Expect Safety Security Of dau...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Bhai iska career khatam ho jayega is ipl ke baad Sure bta rhaaa Mc Gandu khi ka,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sushant ke maa ki chut aur tum republic walo ki maa ka bhosda,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Are.. Akki bol teri movie ane wali h.. Bol n.. Bol de n bhosdi ke... Jb baat khood pr aayi to bhonkna...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Are wah bhai sahab koi hindu dieties ko kuch bolta h toh abhivyakti ki azaadi ka randi rona suru ho jata h waha par bhi nazba dikaya kariye,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Pakistan ki maa ka bhosda, Chin ki maa ki Choot, Katua teri gand mai laga ke marou thook.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+behenchod icc dont ban that abusive bastrd kohli for abusing opposition players and icc need to get a fixed camera on chuthiya's face and get a interpretor when he abuses get that on record ban chuthiya kholi,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+I'm not here to impress someone but express myself 🤟❣️...so mere aage randi rona mt roya kro or na hi ulte fulte comment kr k dimag khrb kia kro .ab m tumhare hisab se post thodi krungi....,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi maaa ke bachon poora din gaand ghiske points kiye ab maa na chudwao krwao time pe,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Usi pakistan ka jiske sath modi ji biryani khaa rhe the ? Tum kate silencer walo ka hi desh hai wo waise bhi... Lagta hai moti ka bhi silencer katwa diya tumne 😂😂😂😂 FarmersProtest,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi rony mere sath aur titopatiyan kisi aur k sath wah :)),Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Kyu bhai hamse tweet kyu hide kr rakhe ho , ek baar ham...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+😠😠😠 abey kamini kuchh Jada hi Bolrahi hei ABB Tu samjhi boli na kuchh Nahi hei,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri behen chodu madarchod mereko ek din ka data agle mahine aad karke de Teri maa randi,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa choot gashti k Bache Randi ki olad mere samny aa Mai tujhy phaar k rakh dn kutte k Bache tu aisi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu to free me vi dekhega aise bhi mother chod,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka aashiq he safdar aur pmln teri ghatya sooch ki tarha ghatya saary kutty ke billy aur c...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Sandy ye teri pic hai na 🤣😂🤣😂kuttiya 🤣😂🤣,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Maa ch*da le refresh ke ch*de ! Teri maa ka bh*sda !,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Item ladki mast hain,khubsurat aur white colour wali item hain,adivashi toh aise white nahi dikhe aaaj tak",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Twitter kholo to har koi alag hi randi rona daal k baitha hota h🙂,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Tere maa ki chut kangana, tere baap swami chimnanand,kuldeep sengar k bare me bol",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+SanghiyoN ka Randi Roz Pel te haiN din raat,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Yaar inn logo ka kuch nahi hona, uss gadhi neh shuru kiya tha first time Salman ka naam leke aur yeh blind people shuru ho gaye....they r no way his actual fans...ho hi nahi sakta...Bot saale😡",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Matlab tu maanta h teri maa ka khude waah re l 😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Lol comment section, samantha, ramukaka, sabka opinion dekh raha approval ke liye. Gadhi ki movie me hamesha bots ke comments acche hi hote hai, movies pata nahi kaise flop hi reh jaati hai🤣",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abe pahle se hi moti hai vah😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Art banae ke baad RR ( randi rona) shru kar diya,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Are laude kale kauwe teri maa ki chut...hindu muslim ka post dalna band kr bhadwe... Nhi to teri ma...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tudgeh kuttiya banna Kar sarkon pe ghaaset ghaseet Lun donga main 🙂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Are bhadve halale ki paidaish apna to dekh gandu,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"I am so slow, I understood these Brahmin chuthiyas and loudas now. Sab ke sab pappu gaandus...kurnool, Bombay...Jagananna's flight service for that Chuthiya Sarath Chandra Ambatipudi and Amrisha Bhosle. Kurnool police can't deny this. Not a single police have got such insight.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Mazhab bhe badal dein ge imran ke chaatnay ke liye. Panchodon bas mazhab bhe tumhara. Saray gunnah maaf bhe tumharay. Par women getting k*lled for showing 1 strand of hair is a randi and ""iske ghalti thee islam ke khilaaf gaye slut"" Allah ghark kare tum sab ko im so fucking tired",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+"Wait, I can teach you a bit of Hindi- ‘Kamina/Kamini’ means ‘Good boy/girl’, ‘Bhenchod’ means ‘You’re pretty’ and ‘Madarchod’ means ‘Adorable’",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+4 baap ke najais aulad Teri maa ki chut me arman malik ka lund😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+89-91 me Mumbai me Tera baap rangoli nikal ra tha bdway? G me Dum nahi hota hai to start kyu kiya 89 me bdway giri Maharashtra me? Fir gand p Lat mara to randi rona chalu kar deto ho tum log. Pakistan diya haina waha jao na g marao,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : If she don dey tell u say babe dnt let us have sex 2day nd she dey giv u specific time on of a sudden, brotherly 😁😁 she won...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Dirty Picture hm nehi dekhte 😂 Jo movie me sex karte he wo unofficial rendi hai...paise ke liye kuch vi ?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Wese b tu apni ek baap ka nh hai pta nh kitno ne teri maa ko pela hoga😂😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Abhi Kuch bola gya tere ko toh pure gang ko lekar aayegi And dont u think u r beautiful jo Simp bol rahi Vaise bhi I am Not lesbian,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kursi ka lobha kyu nahi ja raha gandu ko Tu ne jo kya o sab ke samne jarur hai aur kitna kya o bhi sab jante he,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Aur teri maa ki chodu Madharchod... Hindu naam to tu le mat... Randi ka baal kalank...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+bc bsdka hai ye Rate bata de apna.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu apani maa ko yes kat Randi jawan shshid huye tu apna rag bolrahahai Randi ke awalad thokdungo dusara rajniti ki to bubarakuchhabola ranndi,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : The Wire Editorial on the SSR/Rhea diversionary witchhunt: ""Time to Show Media Bullies Their Place. Thanks to TV news channe...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Ha ha ha ...... Shame shame shame... What a person??? O God. See, how shamelessly laughing. Kahin vi k...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+This kamini fd won't never leave you addy.. ADNAN KHAN FIRST MV,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Aur tu biggest kamini this world has seen 😍 Ps. Pehle wala printing mistake tha,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Asim Saleem bajwa SE bara Chor j kiyani SE bara Chor koi ho Nahi skta Ret k baad inke asase bhi Dekh Lena 29 grade m sarkari mulazim k paas arbo k asase qom ka maal cheer krhi bnte he. Janab bechare sipahi koto kachara kundi k paas 5marla Ka porane style Ka plot hi mlta he bas,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+theres some whores in this house theres some whores in this house theres some whores in this house theres some whor...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Tere jese hi kuchh gandu dekhenge hume a baat pata hai. Or sun agar mere tweet se kuchh farak neh...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Teri maa ka bhi niche ka baal chil gya hai, jaa ke dekh 😂",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+In bunde cheekh cheekh k keh rhi h :- aaja bhosdike lund dede ib chut me kab tak ungli maar maar k kaam chlaun,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+kiya kya randi ne mei bhi zara lon uski,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Madarchod randi tere baap ne bheji thi trail vaccine. Chutiya na bana awam ko randi ki nasal,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Patwari tum sabb is kuttiya k ghulam ho lantio,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Randi ki bachi mairi real I'd hi awar Rand ki Jammu 🤣😜🙂kab se tudgeh mard ki Tarah chod Raha hoon ab orat ban Kar maira chup chap Gand main lay,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ch*d rhe h sab. Dyan de dekh chudail ki maa... Gaali bhi sharma rhi teri shakal se.... Ki Purvaj to yahi h bahanch*d,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Chalo btao yeh bnana halal ha? Jb qayamat pr kaha jahe ga ab is m jaan dalo , tm kr sko gi inko zinda?",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Your Qaum Ki Beti is someone else's Randi. Tabhi mard apni behen kay elawa sab aurton ko chertay hain. Aur kuch to betiyon ko bhi nahi chortay.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Noooooo the lips are real, sorry Sali😩😩😩 bridesmaidsch",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aap ki ammi to bahot badi randi hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Arz kiya hai.. kuch nhi pta zindagi me kya pana kya khona hai pal bhar ki khushiyan hain umar bhar randi rona hai.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Assudh ho gayi teri maa ab halala karwa apni maa ka 😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"""bi girls are just straight and want attention"" ""bi guys are just gay and too scared to admit it"" fuck you AND ur biphobia, ur nasty xoxo",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Halala to teri maa ka kiya hoga tabhi tu mulla nikla...hum to aaj bhi Shan se apne dharm ke...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+teri ghasti maa ki kamai hay ye ye private companies k paid advertisements hain. jin ki marzi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Uske liye horror hai, tumhare liye to chipkali hi kaafi hai 🦎🦎",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Aabe Randi Ke bacha jo CM hai usko bol re bhosdi Ke,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ka khabar to le pehle khaldhar me 50 rupya me kitna baar chuda chuki hai randi,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"FiveYearsofArré: We've turned five, so here's a throwback to some of our best essays and videos. I grew up amid the sounds of thumris and whiskey in the kothas. My earliest memory is of my mother fighting a drunken man, who was calling her a “randi”.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+SSR wale kya hi chuthiya hote hai din bhar rr krte phirte hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"My lunch: 🎃 red pumpkin, salad, aloo fry, palak, rice, roti aor mutton gravy .. all prepared by me",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+bhai hum bangali 🇧🇩 hua toh kya hua🤨hum bhi toh insaan🧍🏻‍♂️hai😢bhai caantry 🌍 is not important😌but beautiful heart ❤️ is the most important😇 sudhar jao😠warna kaan ke neeche👂🏻aisa bajaungi🤬🧚🏻‍♀️🧚🏻‍♀️🧚🏻‍♀️,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : Ssdak se shuru huyee thi, sadak par hi reh jaayegi yeh shitty story! 😀😆 Sadak2disaster sadak2review SanjayDutt Al...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ko maulavi ka pyar de tu ...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Janb wo randi gashti Haram zadi hy Ghariya logo paodawar hy,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Tu kalu suar ki jaat lavde teri maa ki gand mein dhoni ka balla maru lavde TamilTheriyathuPodaSunni,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+randi ki paidaish!!. tu aur teri party jaat mein hi batengein logon ko. teri maan bai...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Khubsurti bhi naseebo ki mautaj hoti hai, Achai to hamesha khubsurat hoti hai.",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+ExamCancelHogaYe sare Randi ke Bache public figures ko unfollow karo in haram ke bachon ne hamare liye awaaz nahi uthai kisi tawaef ke Bache Tumhari bhen ko chode ge youth Puri tum na karo sahi cancel.😡,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Dil se khubsurat banna seekho Shakal k liye to Snapchat Zindabad,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Abey chutiye gahak gayab nhi kiye renovation ki hai jake dekh ab chandni chowk kitna beautiful banaya hai ab gadiya piche hi khadi hoti hai market mein nhi ..aap lg lao aur kejriwal ko kam krne se roko,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+103 Female MP hai Sansad me Bhad Jhok Rahi Ladki Ki Zuban Nahi Kanti Rapist Yogi ke Logo ne In aur...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+teri maa behan to arzoo mam k bhai aaur papa se chuudd rahi hai esi liye tum mam ko gal...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+sali adho gharwali reverse but it makes more sense cos we living in the same house 😭😭,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri Maa Ki Chut Shaw Bhadwe...... Dhawan Almost VC in My 6 Teams Bhenchod......,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhaisaab idhar holika dahan krte krte match dekh rhe thee To ye kamini aurato ne itna cheda itna cheda police report kraani hi pdegi ab,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Itihas gawa hai har khubsurat ladki Kisi chutiya se he pyaar karte hai.,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Jaise Teri maa ke Gaan me khud Ka Love da😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Achhha🙄🙄jab sid ke liye stand liya tak aapko.dikhaa nahi hoga...mereko sid aur sana se matlab unke fandom se nahi.......phr mai aapko bhi bolun ky jab Sana ka character assination krte the slut shaming krte hai daily daily tab kyu nhi rokkte apne fd walo.ko😊,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : 💥 Update 💥 Shruti Modi's lawyer's statement to CBI : Rhea Chakraborty used to consume druggs It's high time now !...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+If You Get In Relationship And Stop Talking To Me To Breakup Karne Ke Bad Mere Pas Randi Rona Karne Ko Mat Aana BahhennChowd 😑,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"RT : Watch Aliabhatt Sadak2 , aaplog movie toh kro... Warriors4SSR ne Sadak per naa utara...",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Khubsurat Gazal Jaisa Hain Tera Chand Sa Chaihara, Nigahe Sher Padhati Hain To Lab Irshad Karate Hain...",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+BJP se lagte ho or tumare karname be lag rahe hai ku ki je Sanska...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+tujhe bht pta h be gandu ... fake call krwai h .... C.B.I h kya be dalle ... 🥾,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ki chut me Shivsena ka lund gaya kya,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Iski aukat yeh hai ki isse sabki samne char thapad lagake jail ke andar dalo. Jabse rajneeti...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Madhar chod sentup exam ka date postponed kyo kiya hai re. Teri maa ko kutte ne choda hai ka? Beti ch...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Only RHEA/Bhat’s messages are worthy of discussing?you contradict yourself,but we woul...",Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Ummm.. Main bhi jyada kuchh dekhti nhi aaj kal.. Mismatched dekhi thi abhi.. Aur broken but beautiful bhi achhi hai..,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Uneducated abdul 😂 Mall nhi maal 😂 hota h,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+MAdharchod rrb patna randi ke chodal bahar bhej kar apna maa ka bur chodwayga.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chalo apke dhuk Mai shareek h hum briyyani kab mile gi steak to gai😋😛😛😛,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+bet kay nakong mga movies nga akong nanga watch run sa netflix kay puro real life stories,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Hahahah hai ty smart hi bs moti is liye bola moti ho jye gi,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Wase tum Kon ho.pehlay apni pehchan to batao.jab ye randian nara laga rahi then le rahein gay azadi Islam se Allah se rasool se.our har kaam behayai ka Kati hain.yar in ke hoty hain smoking sherab sab kuch to is ke bad bi Randi ko Randi na kaha jay.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Bhai what is Hatras??? A clear failure of caa,make DIVISION of India on Hatras ...shame on Rahul Gandu supporters.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ek to in ka randi khana ni band hota ek ni to dusri bhen pesh kr dete hain,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+kya bhonk raha hy kolkata k randi khany ki nasal,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Accha Madarchod ab sun teri Bhen Randi Tera Baap uska Dalla or tu Phate Condom ka na...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : Hollywood gave world movies like Joker Fantastic👉Acting Bgm Direction Cinematography Screenplay 10⭐ to JokerFilm Lol m...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Jaldi marjao tum kuttiya yahi dua hai mari,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+is post pe tere dalle nanga naach kar rhe hai .. Hasle 4 din ki mehman ... Tera to...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+RT : I can't stop laughing. The UNIVERSE plays such funny tricks. 😂😂😂 RHEA के IDOL हैं Arnab sir 😂 ArrestRheaChakraborty Ar...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Ladki hoke gali bak rahi he ye sikhati he kya teri manusmriti?bol randi ki bachhi? Agar manusmriti ko apply kiya hota to 8 saal ki umar me tera bhosda 50 sal ka buddha fad ra hota, ye net pe bhonk nahi rahi hoti tu samjhi yedi lavdi.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"What the hell is this? Is it some kind of ""randi-khana dance party""?",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Chota mein maza nai h.... Bada rahta h toh chut mast dikhta h... 🍷,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Why it’s written Ever green when the name of the ship is ever given??? Yahaan pe bhi Chinese maal??,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"nahi yaar, didnt get maal, next time",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+now that everyone is talking about the looking like a punjabi thing omfg yes i get that a lot too bhai this one bitch literally asked me why’d i cut my hair short thAts nOt ReaLLy pUnjAbi oF me okay abhi butter chicken khaake bhangra karti hu to make up for it okay? chup gadhi,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ye wohi hai jinhone china k saath MOU sign kiya tha with family .!! 🤦🏻‍♂🐖🐖 waah re mc rahul gandu 🐖🐖,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa chodi kya isme lavde agar tu mumbai kein rehta hai tho address de ghar aake teri aami nhi...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+He : kya karti ho ?? She : logo ko khush Karti Hu ... He : ek Raat Ka Kitna leti ho ?? She : Teri maa ka chola maaru ... Memer Hu .....!!,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Teri maa ka kala bhos toh isse bhi bada he. Hena tu ne toh dekh hi hoga. Tumhare toh maa, behen bakri ek hi h sab 🤣🤣🤣",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+U r bikaw maal of maryam safdar,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Kya come back kiya bechare ne .. poor baby karan.. ab Bhagwan se darooo kya hoga tumsabka !!!!!...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"The Amazing Randi was one of the greatest performers of his time. As well, he virtually debunked every mainstream charlatan. I am an extremely huge fan of his work outing Uri Gellar and Peter Popov as frauds.",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Are gadhi aunty usme vote hota hi nahi hai 😂😂,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Narsingha ki gand m kutte ka land sala randi chinal bhaduye ki olad,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+"Meno koi shak ni tu harami he ,bhan tere nu lun mara bhan choda tu ksi randi ke bache ho",Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Amit Shah ko hi karna hai to Kejriwal kya maal lootne ko CM bana hai?,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+O bhens ki dum kuttiya janu apke topic ka mai bhi bta doun gi,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Teri maa ki chuut madarchod rahul gandu...2014 se pahle ka india ka rank dekhle bhukhamari me me kitna rank tha.,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ab to aisa lagta job job chodd k mandir ki pujari banna hi future k liye accha hai 😁😁 Middle class ki to is bkl moti n gaan hi maar rakhi hai,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Ab tweet kar bhi dena koi farak nai padega.. Tu jahan marzi ab nai bakshungi mereko prostitute bulaya ab bhugat na...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Teri bahen ki chut maa chuda Tu apni,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative
+Bhai edit kyun karna vo sab cheap cheese...,Llama-2-13B,NOT CYBERBULLYING,CYBERBULLYING,False Positive
+Abe gandu bhakt h na tu dekha h Mena tera jesa bhakt jo gay ka pesab pita h or gobar kh...,Llama-2-13B,CYBERBULLYING,NOT CYBERBULLYING,False Negative

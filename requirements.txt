@@ -1,0 +1,13 @@
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+datasets
+openai
+anthropic
+pandas
+numpy
+scikit-learn
+tqdm
+nest_asyncio
